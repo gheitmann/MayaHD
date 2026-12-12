@@ -1,0 +1,324 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>7111992</id>
+  <defaultcontrol>50</defaultcontrol>
+  <allowoverlay>yes</allowoverlay>
+  <define>#header.label:ShowTimes</define>
+  <define>#header.background:hover_showtimes.png</define>
+  <controls>
+  
+    <control>
+      <description>Background</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>background.png</texture>
+      <visible>!string.contains(#MayaHD.bgImage.Plugins,yes)</visible>
+    </control>
+	
+    <control>
+      <description>Alternate BG</description>
+      <type>image</type>
+      <id>1</id>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>background_thumbs.png</texture>
+      <visible>[facadeview.smallicons | facadeview.largeicons] + !control.isvisible(24)</visible>
+    </control>
+	
+    <control>
+      <description>Alternate BG</description>
+      <type>image</type>
+      <id>1</id>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>background_filmstrip.png</texture>
+      <visible>[facadeview.filmstrip | facadeview.coverflow] + !control.isvisible(24)</visible>
+    </control>
+	
+    <control>
+      <description>Fanart Background</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>#header.background</texture>
+      <visible>string.contains(#MayaHD.bgImage.Plugins,yes) + control.isvisible(24)</visible>
+    </control>
+	
+    <control>
+      <description>Fanart Backdrop</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>#st_backdrop</texture>
+      <visible>string.contains(#MayaHD.bgImage.Plugins,yes)</visible>
+    </control>
+	
+    <control>
+      <description>Fanart Overlay</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>basichome_fanart_overlay.png</texture>
+      <visible>[facadeview.list]+!control.isvisible(24) + string.contains(#MayaHD.bgImage.Plugins,yes)</visible>
+    </control>
+	
+    <control>
+      <description>Fanart Overlay</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>fanart_overlay_thumbs.png</texture>
+      <visible>[!facadeview.list]+!control.isvisible(24) + string.contains(#MayaHD.bgImage.Plugins,yes)</visible>
+    </control>
+
+    <import>ShowTimesGUI.header.xml</import>
+	
+    <control>
+      <id>1</id>
+      <type>label</type>
+      <description>Header label</description>
+      <posX>185</posX>
+      <posY>28</posY>
+      <width>500</width>
+      <label>#header.label</label>	  
+      <font>Segoe Light22</font>
+      <textcolor>ff6aa5cb</textcolor>
+      <visible>!control.isvisible(24)</visible>	  
+      <animation effect="Fade" time="200">WindowOpen</animation>
+      <animation effect="Fade" time="200">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>listcontrol background</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>736</posX>
+      <posY>215</posY>
+      <width>1019</width>
+      <height>677</height>
+      <texture>listcontrol_bg.png</texture>
+      <animation effect="fade" time="100">WindowOpen</animation>
+      <animation effect="fade" time="100">WindowClose</animation>
+      <visible>facadeview.list+!Control.IsVisible(24)</visible>
+    </control>
+	
+    <control>
+      <description>listcontrol background info</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>736</posX>
+      <posY>953</posY>
+      <width>1019</width>
+      <height>71</height>
+      <texture>listcontrol_bg_info.png</texture>
+      <animation effect="fade" time="100">WindowOpen</animation>
+      <animation effect="fade" time="100">WindowClose</animation>
+      <visible>facadeview.list+!Control.IsVisible(24)</visible>
+    </control>
+	
+    <control>
+      <description>Selected item Label</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>780</posX>
+      <posY>199</posY>
+      <height>42</height>			
+      <width>931</width>
+      <label>#selecteditem</label>
+      <font>Segoe Light22</font>
+      <visible>facadeview.list+Control.IsVisible(50)+!Control.IsVisible(24)</visible>
+      <animation effect="fade" time="200">WindowOpen</animation>
+      <animation effect="fade" time="200">WindowClose</animation>
+      <valign>middle</valign>
+    </control>
+	
+    <control>
+      <description>Number of Files Label</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>1709</posX>
+      <posY>970</posY>
+      <align>right</align>
+      <label>#itemtype: #itemcount</label>
+      <textcolor>6aa5cb</textcolor>
+      <visible>facadeview.list+!Control.IsVisible(24)</visible>
+      <animation effect="fade" time="200">WindowOpen</animation>
+      <animation effect="fade" time="200">WindowClose</animation>
+    </control>
+	
+    <control>
+      <description>Selected item Label</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>0</posX>
+      <posY>199</posY>
+      <width>1920</width>
+      <label>#selecteditem</label>
+      <font>Segoe Light22</font>
+      <align>center</align>
+      <visible>[facadeview.filmstrip | facadeview.smallicons | facadeview.largeicons | facadeview.coverflow] + Control.IsVisible(50) +!Control.IsVisible(24)</visible>
+      <animation effect="fade" time="200">WindowOpen</animation>
+      <animation effect="fade" time="200">WindowClose</animation>
+      <valign>middle</valign>
+    </control>
+	
+    <control>
+      <description>Number of Files Label</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>0</posX>
+      <posY>250</posY>
+      <width>1920</width>
+      <align>center</align>
+      <label>#itemtype: #itemcount</label>
+      <textcolor>6aa5cb</textcolor>
+      <visible>[facadeview.filmstrip | facadeview.smallicons | facadeview.largeicons | facadeview.coverflow]+!Control.IsVisible(24)</visible>
+      <animation effect="fade" time="200">WindowOpen</animation>
+      <animation effect="fade" time="200">WindowClose</animation>
+    </control>
+	
+	
+		<!-- Dummy Labels -->
+		
+		<control>
+			<description>showtimes label</description>
+			<type>fadelabel</type>
+			<id>46</id>
+			<posX>2000</posX>
+			<posY>10</posY>
+		</control>
+		
+		<control>
+			<description>theatre label</description>
+			<type>fadelabel</type>
+			<id>47</id>
+			<posX>2000</posX>
+			<posY>10</posY>
+		</control>
+		
+	
+    <control>
+      <type>fadelabel</type>
+      <description>Theater</description>
+      <id>44</id>
+      <posX>182</posX>
+      <posY>871</posY>
+      <width>386</width>
+      <label>#st_theater</label>
+      <textcolor>85cffe</textcolor>
+      <disabledcolor>ff808080</disabledcolor>
+      <font>font13</font>
+      <align>left</align>
+	  <visible>Control.HasText(46) + !Control.IsVisible(24)</visible>
+      <animation effect="Fade" time="250">WindowOpen</animation>
+      <animation effect="Fade" time="250">WindowClose</animation>
+    </control>
+	
+    <control>
+      <type>fadelabel</type>
+      <description>Showtimes</description>
+      <id>0</id>
+      <posX>182</posX>
+      <posY>914</posY>
+      <width>386</width>
+      <label>#st_moviedate @ #st_showtimes</label>
+      <disabledcolor>ff808080</disabledcolor>
+      <font>font13</font>
+      <align>left</align>
+      <visible>control.hastext(46) + !Control.IsVisible(24)</visible>
+      <animation effect="Fade" time="250">WindowOpen</animation>
+      <animation effect="Fade" time="250">WindowClose</animation>
+    </control>
+	
+    <import>common.facade.xml</import>
+	
+    <!--            :: LIST VIEW ::            -->
+    <control>
+      <id>0</id>
+      <type>image</type>
+      <posX>186</posX>
+      <posY>292</posY>
+      <width>373</width>
+      <height>534</height>
+      <texture>#st_poster</texture>
+      <visible>facadeview.list + control.hasfocus(50) +!control.isvisible(24)</visible>
+    </control>
+	
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>122</posX>
+      <posY>226</posY>
+      <width>501</width>
+      <height>663</height>
+      <texture>blackborders_video.png</texture>
+      <visible>facadeview.list +control.hasfocus(50) +!control.isvisible(24)</visible>
+    </control>
+	
+    <!--            :: THUMB VIEW ::            -->
+    <control>
+      <id>0</id>
+      <type>image</type>
+      <posX>278</posX>
+      <posY>374</posY>
+      <width>373</width>
+      <height>534</height>
+      <texture>#st_poster</texture>
+      <visible>[facadeview.smallicons | facadeview.largeicons] + control.hasfocus(50) + !control.isvisible(24)</visible>
+    </control>
+	
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posY>307</posY>
+      <posX>213</posX>
+      <width>501</width>
+      <height>663</height>
+      <texture>blackborders_video.png</texture>
+      <visible>[facadeview.smallicons | facadeview.largeicons] + control.hasfocus(50) + !control.isvisible(24)</visible>
+    </control>
+
+	<import>ShowTimesGUI.details.xml</import>
+	
+    <control>
+      <animation effect="slide" start="-60,0" end="0,0" tween="quadratic" easing="in" time="400" delay="600">WindowOpen</animation>
+      <animation effect="slide" start="0,0" end="-60,0" tween="quadratic" easing="in" time="400" delay="100">WindowClose</animation>
+      <id>1</id>
+      <type>image</type>
+      <posX>0</posX>
+      <posY>457</posY>
+      <texture>hiddenmenu_tab.png</texture>
+      <visible>[facadeview.list|facadeview.smallicons|facadeview.largeicons|facadeview.album]+Control.HasFocus(50)</visible>
+    </control>
+	
+    <control>
+      <animation effect="slide" start="0,-60" end="0,0" tween="quadratic" easing="in" time="400" delay="600">WindowOpen</animation>
+      <animation effect="slide" start="0,0" end="0,-60" tween="quadratic" easing="in" time="400" delay="100">WindowClose</animation>
+      <id>1</id>
+      <type>image</type>
+      <posX>858</posX>
+      <posY>0</posY>
+      <texture>hiddenmenu_tab_up.png</texture>
+      <visible>[facadeview.filmstrip|facadeview.coverflow]+Control.HasFocus(50)</visible>
+    </control>
+
+    <import>ShowTimesGUI.hiddenmenu.xml</import>	
+	
+  </controls>
+</window>

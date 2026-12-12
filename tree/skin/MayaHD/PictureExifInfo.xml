@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>5000</id>
+  <defaultcontrol>3</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <define>#header.label:Picture EXIF</define>
+  <define>#header.background:hover_my pictures.png</define>
+  <controls>
+
+    <!--
+      PictureExifInfo.xml  -  GUIPicureExif / Window.WINDOW_PICTURE_EXIF = 5000 (MP 1.39)
+      MayaHD 1.6.0.0 shipped DialogPictureInfo.xml (the old dialog) but not the
+      1.39 full-window EXIF view, so that window opened empty.
+      Binds [SkinControl(2)] imgPicture (GUIImage) and [SkinControl(3)]
+      listExifProperties (GUIListControl).  Layout follows MayaHD's own
+      DialogPictureInfo.xml; only textures the skin already ships are used.
+    -->
+
+    <control>
+      <id>1</id>
+      <description>BG</description>
+      <type>image</type>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>background.png</texture>
+    </control>
+
+    <control>
+      <id>1</id>
+      <description>Fanart Background</description>
+      <type>image</type>
+      <visible>string.contains(#MayaHD.bgImage.Plugins,yes)</visible>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>#header.background</texture>
+    </control>
+
+    <control>
+      <id>1</id>
+      <description>Fanart Overlay</description>
+      <type>image</type>
+      <visible>string.contains(#MayaHD.bgImage.Plugins,yes)</visible>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>basichome_fanart_overlay.png</texture>
+    </control>
+
+    <import>common.time.xml</import>
+
+    <control>
+      <id>1</id>
+      <description>Header label</description>
+      <type>label</type>
+      <posX>775</posX>
+      <posY>42</posY>
+      <width>702</width>
+      <height>92</height>
+      <font>Segoe Light40</font>
+      <textcolor>ff6aa5cb</textcolor>
+      <label>#header.label</label>
+      <animation effect="Fade" time="100">WindowOpen</animation>
+      <animation effect="Fade" time="100">WindowClose</animation>
+    </control>
+
+    <!-- picture preview area, same geometry as DialogPictureInfo.xml -->
+    <control>
+      <id>1</id>
+      <description>Preview backing</description>
+      <type>image</type>
+      <posX>175</posX>
+      <posY>291</posY>
+      <width>434</width>
+      <height>285</height>
+      <texture>black.png</texture>
+      <animation effect="fade" time="450" reversible="false">visible</animation>
+      <animation effect="fade" time="100">WindowClose</animation>
+    </control>
+
+    <control>
+      <id>2</id>
+      <description>Current picture</description>
+      <type>image</type>
+      <posX>181</posX>
+      <posY>291</posY>
+      <width>434</width>
+      <height>288</height>
+      <texture>#pictures.exif.picture</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <centered>yes</centered>
+      <visible>!control.hasthumb(555)</visible>
+      <animation effect="fade" time="450" reversible="false">visible</animation>
+      <animation effect="fade" time="100">WindowClose</animation>
+    </control>
+
+    <control>
+      <id>555</id>
+      <description>Additional image (map / extra)</description>
+      <type>image</type>
+      <posX>181</posX>
+      <posY>291</posY>
+      <width>434</width>
+      <height>288</height>
+      <texture>#pictures.exif.additional</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <centered>yes</centered>
+      <visible>control.hasthumb(555)</visible>
+      <animation effect="fade" time="450" reversible="false">visible</animation>
+      <animation effect="fade" time="100">WindowClose</animation>
+    </control>
+
+    <control>
+      <id>1</id>
+      <description>Preview frame</description>
+      <type>image</type>
+      <posX>112</posX>
+      <posY>225</posY>
+      <width>560</width>
+      <height>414</height>
+      <texture>blackborders_pictures.png</texture>
+      <animation effect="fade" time="100">WindowClose</animation>
+    </control>
+
+    <!-- EXIF icon strip for the current picture -->
+    <control>
+      <id>1</id>
+      <description>EXIF icons</description>
+      <type>image</type>
+      <posX>175</posX>
+      <posY>660</posY>
+      <width>444</width>
+      <height>96</height>
+      <texture>#pictures.exif.images.horizontal</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <centered>yes</centered>
+      <animation effect="fade" time="450" reversible="false">visible</animation>
+    </control>
+
+    <!-- [SkinControl(3)]: the EXIF property list -->
+    <control>
+      <id>3</id>
+      <description>EXIF properties</description>
+      <type>listcontrol</type>
+      <posX>660</posX>
+      <posY>199</posY>
+      <width>1100</width>
+      <height>755</height>
+      <onleft>3</onleft>
+      <onright>3</onright>
+      <scrollOffset>4</scrollOffset>
+      <textXOff>10</textXOff>
+      <textXOff2>320</textXOff2>
+      <font>font13</font>
+      <itemHeight>38</itemHeight>
+      <textureHeight>38</textureHeight>
+      <textcolor>ffb2d4f5</textcolor>
+      <textcolor2>ffffffff</textcolor2>
+      <dimColor>ffffffff</dimColor>
+      <spinPosX>2828</spinPosX>
+      <spinPosY>2000</spinPosY>
+      <animation effect="Fade" time="200">WindowOpen</animation>
+      <animation effect="Fade" time="200">WindowClose</animation>
+    </control>
+
+  </controls>
+</window>

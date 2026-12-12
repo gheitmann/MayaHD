@@ -1,0 +1,120 @@
+<window>
+  <controls>
+
+    <control>
+      <description>Name label</description>
+      <type>label</type>
+      <label>#Trakt.Translation.Name.Label</label>
+      <id>0</id>
+      <posX>780</posX>
+      <posY>260</posY>
+    	<width>240</width>
+    	<align>left</align>
+    	<font>Segoe Light18</font>
+    	<textcolor>6aa5cb</textcolor>			
+    	<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+    	<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+    	<animation effect="fade" start="0" end="100" time="300" delay="350" reversible="false">visible</animation>			
+    </control>
+		
+    <control>
+      <description>Name</description>
+      <type>label</type>
+      <label>#Trakt.Person.Name</label>
+      <id>0</id>
+      <posX>1150</posX>
+      <posY>260</posY>
+    	<width>500</width>
+    	<align>left</align>
+    	<font>Segoe Light20</font>
+    	<textcolor>ffffff</textcolor>
+    	<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+    	<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+    	<animation effect="fade" start="0" end="100" time="300" delay="350" reversible="false">visible</animation>
+    </control>
+		
+    <control>
+      <description>Birthplace label</description>
+      <type>label</type>
+      <label>#Trakt.Translation.Born.Label</label>
+      <id>0</id>
+      <posX>780</posX>
+      <posY>315</posY>
+    	<width>240</width>
+    	<align>left</align>
+    	<font>Segoe Light18</font>
+    	<textcolor>6aa5cb</textcolor>			
+      <visible>!string.equals(#Trakt.Person.Birthplace,)</visible>
+    	<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+    	<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+    	<animation effect="fade" start="0" end="100" time="300" delay="350" reversible="false">visible</animation>			
+    </control>
+		
+    <control>
+      <description>Birthplace value</description>
+      <type>fadelabel</type>
+      <label>#Trakt.Person.Birthplace</label>
+      <id>0</id>
+      <posX>1150</posX>
+      <posY>315</posY>
+    	<width>500</width>
+    	<align>left</align>
+    	<font>Segoe Light18</font>
+    	<textcolor>ffffff</textcolor>			
+      <visible>!string.equals(#Trakt.Person.Birthplace,)</visible>
+    	<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+    	<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+    	<animation effect="fade" start="0" end="100" time="300" delay="350" reversible="false">visible</animation>			
+    </control>
+		
+    <control>
+      <description>Birthday label</description>
+      <type>label</type>
+      <label>#Trakt.Translation.Birthday.Label</label>
+      <id>0</id>
+      <posX>780</posX>
+      <posY>370</posY>
+    	<width>240</width>
+    	<align>left</align>
+    	<font>Segoe Light18</font>
+    	<textcolor>6aa5cb</textcolor>			
+      <visible>!string.equals(#Trakt.Person.Birthday,)</visible>
+    	<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+    	<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+    	<animation effect="fade" start="0" end="100" time="300" delay="350" reversible="false">visible</animation>			
+    </control>
+		
+    <control>
+      <description>Birthday value</description>
+      <type>fadelabel</type>
+      <label>#Trakt.Person.Birthday</label>
+      <id>0</id>
+      <posX>1150</posX>
+      <posY>370</posY>
+    	<width>500</width>
+    	<align>left</align>
+    	<font>Segoe Light18</font>
+    	<textcolor>ffffff</textcolor>			
+      <visible>!string.equals(#Trakt.Person.Birthday,)</visible>
+    	<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+    	<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+    	<animation effect="fade" start="0" end="100" time="300" delay="350" reversible="false">visible</animation>			
+    </control>
+		
+    <control>
+      <description>User About</description>
+      <type>textboxscrollup</type>
+      <id>0</id>
+			<posX>780</posX>
+			<posY>443</posY>
+			<width>931</width>
+			<height>220</height>
+			<seperator>-----------------------------------------------------------------------------------</seperator>
+      <label>#Trakt.Person.Biography</label>
+    	<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+    	<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+    	<animation effect="fade" start="0" end="100" time="300" delay="350" reversible="false">visible</animation>
+    </control>
+		
+  </controls>
+</window>

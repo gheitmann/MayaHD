@@ -1,0 +1,154 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>803</id>
+  <defaultcontrol>50</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <define>#header.label:14001</define>
+  <define>#header.background:hover_extensions.png</define>
+  <controls>
+  
+    <import>common.window.background.xml</import>
+    <import>common.time.xml</import>
+	
+    <control>
+      <id>1</id>
+      <type>label</type>
+      <description>Header label</description>
+      <posX>185</posX>
+      <posY>28</posY>
+      <width>500</width>
+      <label>#header.label</label>	  
+      <font>Segoe Light22</font>
+      <textcolor>ff6aa5cb</textcolor>
+      <animation effect="Fade" time="200">WindowOpen</animation>
+      <animation effect="Fade" time="200">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Selected item Label</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>780</posX>
+      <posY>169</posY>
+      <width>931</width>
+      <label>#selecteditem</label>
+      <font>Segoe Light22</font>
+      <animation effect="fade" time="100">WindowOpen</animation>
+      <animation effect="fade" time="100">WindowClose</animation>
+    </control>
+	
+    <control>
+      <description>listcontrol background</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>736</posX>
+      <posY>215</posY>
+      <width>1019</width>
+      <height>677</height>
+      <texture>listcontrol_bg.png</texture>
+      <animation effect="fade" time="100">WindowOpen</animation>
+      <animation effect="fade" time="100">WindowClose</animation>
+      <visible>!Control.IsVisible(51)</visible>
+    </control>
+
+    <control>
+      <id>1</id>
+      <description>listcontrol background info</description>
+      <type>image</type>
+      <posX>736</posX>
+      <posY>953</posY>
+      <width>1019</width>
+      <height>71</height>
+      <texture>listcontrol_bg_info.png</texture>
+      <animation effect="Fade" time="100">WindowOpen</animation>
+      <animation effect="Fade" time="100">WindowClose</animation>
+      <visible>!Control.IsVisible(51)</visible>	  
+    </control>
+
+    <control>
+      <type>group</type>
+      <layout>StackLayout</layout>
+      <description>group element</description>
+      <posX>210</posX>
+      <posY>267</posY>
+			<layout>StackLayout(7, Vertical, true)</layout>			
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>		
+
+			<control Style="SettingsButton">
+        <description>Sections</description>
+        <type>button</type>
+        <id>2</id>
+        <label>#MPEI.Translation.Sections.Label</label>			
+        <onup>17</onup>
+        <ondown>3</ondown>
+				<onright>50</onright>
+				<onleft>50</onleft>		
+				<width>365</width>
+				<height>52</height>				
+				<textYOff>10</textYOff>						
+      </control>
+
+			<control Style="SettingsButton">
+        <description>Restore Defaults</description>
+        <type>button</type>
+        <id>3</id>
+				<label>#MPEI.Translation.RestoreDefaults.Label</label>							
+        <onup>2</onup>
+				<ondown>2</ondown>
+				<onright>50</onright>
+				<onleft>50</onleft>		
+				<width>365</width>
+				<height>52</height>				
+				<textYOff>10</textYOff>						
+			</control>
+		  
+		</control>
+	
+    <control>
+      <description>group element</description>
+      <type>group</type>		
+      <animation effect="fade" time="200">WindowOpen</animation>
+      <animation effect="fade" time="200">WindowClose</animation>
+			
+      <control>
+        <description>composite control consisting of a list control and a thumbnail panel</description>
+        <type>facadeview</type>
+        <id>50</id>
+				
+        <control>
+          <description>listcontrol</description>
+          <type>listcontrol</type>
+          <id>50</id>
+					<onleft>2</onleft>
+					<onright>2</onright>
+          <scrollOffset>1</scrollOffset>
+          <posX>736</posX>
+          <posY>262</posY>
+          <height>644</height>
+          <spinPosX>787</spinPosX>
+          <spinPosY>967</spinPosY>
+          <spinAlign>left</spinAlign>
+          <textXOff>30</textXOff>
+          <dimColor>ffffffff</dimColor>
+        </control>
+				
+      </control>
+    </control>
+		
+    <control>
+      <description>Chosen selected item Description</description>		
+      <type>textboxscrollup</type>
+      <posX>78</posX>
+      <posY>500</posY>
+      <width>640</width>
+      <height>375</height>
+      <animation effect="Fade" time="100">WindowOpen</animation>
+      <animation effect="Fade" time="100">WindowClose</animation>
+      <label>#MPE.Selection.Description</label>
+      <visible>control.hasfocus(50)+!player.hasmedia</visible>	 		
+      <seperator>----------------------------------------------------------------------------------------------</seperator>			
+    </control>
+	
+  </controls>
+</window>

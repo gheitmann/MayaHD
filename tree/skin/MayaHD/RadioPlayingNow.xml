@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>764</id>
+  <defaultcontrol>3000</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <define>#header.label:Radio Now Playing</define>
+  <define>#header.background:hover_my radio.png</define>
+  <controls>
+
+    <!--
+      RadioPlayingNow.xml  -  TvPlugin.RadioPlayingNow (Window 764, MP 1.39)
+      MayaHD 1.6.0.0 shipped MyRadio.xml / myradiorecorded.xml but not this
+      window, so Radio -> "Playing now" opened blank.  The class binds no
+      [SkinControl] ids, it only fills #Radio.Listen.* properties.
+      Layout follows MayaHD's MyMusicPlayingNow.xml / DialogPictureInfo.xml.
+    -->
+
+    <control>
+      <description>Background</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>background.png</texture>
+    </control>
+
+    <control>
+      <description>Fanart Background</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>#header.background</texture>
+      <visible>string.contains(#MayaHD.bgImage.Plugins,yes)</visible>
+    </control>
+
+    <control>
+      <description>Fanart Overlay</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>basichome_fanart_overlay.png</texture>
+      <visible>string.contains(#MayaHD.bgImage.Plugins,yes)</visible>
+    </control>
+
+    <import>common.time.xml</import>
+
+    <control>
+      <description>Header label</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>775</posX>
+      <posY>42</posY>
+      <width>702</width>
+      <height>92</height>
+      <font>Segoe Light40</font>
+      <textcolor>ff6aa5cb</textcolor>
+      <label>#header.label</label>
+    </control>
+
+    <!-- station logo / thumbnail -->
+    <control>
+      <description>Logo backing</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>175</posX>
+      <posY>291</posY>
+      <width>434</width>
+      <height>285</height>
+      <texture>black.png</texture>
+    </control>
+
+    <control>
+      <description>Station logo</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>181</posX>
+      <posY>291</posY>
+      <width>434</width>
+      <height>288</height>
+      <texture>#Radio.Listen.Thumb</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <centered>yes</centered>
+    </control>
+
+    <control>
+      <description>Logo frame</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>112</posX>
+      <posY>225</posY>
+      <width>560</width>
+      <height>414</height>
+      <texture>blackborders_pictures.png</texture>
+    </control>
+
+    <!-- track / stream information -->
+    <control>
+      <description>Track title</description>
+      <type>fadelabel</type>
+      <id>3101</id>
+      <posX>660</posX>
+      <posY>199</posY>
+      <width>1100</width>
+      <font>Segoe Light22</font>
+      <label>#Radio.Listen.Title</label>
+    </control>
+
+    <control>
+      <description>Channel name</description>
+      <type>label</type>
+      <id>3102</id>
+      <posX>660</posX>
+      <posY>281</posY>
+      <width>1100</width>
+      <font>font13</font>
+      <textcolor>ffb2d4f5</textcolor>
+      <label>#Radio.Listen.Channel</label>
+    </control>
+
+    <control>
+      <description>Genre</description>
+      <type>label</type>
+      <id>3103</id>
+      <posX>660</posX>
+      <posY>323</posY>
+      <width>1100</width>
+      <font>font13</font>
+      <textcolor>ffb2d4f5</textcolor>
+      <label>#Radio.Listen.Genre</label>
+    </control>
+
+    <control>
+      <description>Start time</description>
+      <type>label</type>
+      <id>3104</id>
+      <posX>660</posX>
+      <posY>365</posY>
+      <width>1100</width>
+      <font>font13</font>
+      <textcolor>ffb2d4f5</textcolor>
+      <label>#Radio.Listen.Start</label>
+    </control>
+
+    <control>
+      <description>Duration</description>
+      <type>label</type>
+      <id>3105</id>
+      <posX>660</posX>
+      <posY>407</posY>
+      <width>1100</width>
+      <font>font13</font>
+      <textcolor>ffb2d4f5</textcolor>
+      <label>#Radio.Listen.Duration</label>
+    </control>
+
+    <control>
+      <description>Description</description>
+      <type>textboxscrollup</type>
+      <id>3106</id>
+      <posX>660</posX>
+      <posY>470</posY>
+      <width>1100</width>
+      <height>330</height>
+      <font>font13</font>
+      <textcolor>ffffffff</textcolor>
+      <label>#Radio.Listen.Description</label>
+      <scrollOffset>6</scrollOffset>
+      <spacing>6</spacing>
+    </control>
+
+    <!-- previous / next channel (same actions as the reference skin) -->
+    <control>
+      <description>Previous channel</description>
+      <type>button</type>
+      <id>3000</id>
+      <posX>1560</posX>
+      <posY>850</posY>
+      <width>135</width>
+      <height>40</height>
+      <textureFocus>arrow_round_left_focus.png</textureFocus>
+      <textureNoFocus>arrow_round_left_nofocus.png</textureNoFocus>
+      <label>-</label>
+      <font>font10</font>
+      <action>94</action>
+    </control>
+
+    <control>
+      <description>Next channel</description>
+      <type>button</type>
+      <id>3001</id>
+      <posX>1721</posX>
+      <posY>850</posY>
+      <width>135</width>
+      <height>40</height>
+      <textureFocus>arrow_round_right_focus.png</textureFocus>
+      <textureNoFocus>arrow_round_right_nofocus.png</textureNoFocus>
+      <label>-</label>
+      <font>font10</font>
+      <action>95</action>
+    </control>
+
+  </controls>
+</window>

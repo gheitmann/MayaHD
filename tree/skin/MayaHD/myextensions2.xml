@@ -1,0 +1,333 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>801</id>
+  <defaultcontrol>50</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <define>#header.label:14001</define>
+  <define>#header.background:hover_extensions.png</define>
+  <controls>
+  
+    <import>common.window.extensions.xml</import>
+    <import>common.time.xml</import>
+	
+    <control>
+      <id>1</id>
+      <type>label</type>
+      <description>Header label</description>
+      <posX>185</posX>
+      <posY>28</posY>
+      <width>500</width>
+      <label>#header.label</label>	  
+      <font>Segoe Light22</font>
+      <textcolor>ff6aa5cb</textcolor>
+      <animation effect="Fade" time="200">WindowOpen</animation>
+      <animation effect="Fade" time="200">WindowClose</animation>
+    </control>
+	
+    <control>
+      <id>1</id>
+      <description>listcontrol background</description>
+      <type>image</type>
+      <visible>!facadeview.filmstrip + !facadeview.smallicons + !facadeview.largeicons</visible>
+      <posX>736</posX>
+      <posY>215</posY>
+      <width>1019</width>
+      <height>677</height>
+      <texture>listcontrol_bg.png</texture>
+      <animation effect="Fade" time="100">WindowOpen</animation>
+      <animation effect="Fade" time="100">WindowClose</animation>
+    </control>
+	
+    <control>
+      <id>1</id>
+      <description>listcontrol background info</description>
+      <type>image</type>
+      <visible>!facadeview.filmstrip + !facadeview.smallicons + !facadeview.largeicons</visible>
+      <posX>736</posX>
+      <posY>953</posY>
+      <width>1019</width>
+      <height>71</height>
+      <texture>listcontrol_bg_info.png</texture>
+      <animation effect="Fade" time="100">WindowOpen</animation>
+      <animation effect="Fade" time="100">WindowClose</animation>
+    </control>
+	
+    <!-- ************** HIDDEN MENU *****************  -->
+	
+	<control>
+		<type>actiongroup</type>
+		<description>action menu</description>
+		<defaultcontrol>2</defaultcontrol>
+		<onexit>50</onexit>
+		<dimColor>00ffffff</dimColor>
+		<buttonX>0</buttonX>
+		<buttonY>0</buttonY>
+		<buttonwidth>521</buttonwidth>
+		<buttonheight>1080</buttonheight>
+		
+		<control>
+			<type>image</type>
+			<id>0</id>
+			<width>1920</width>
+			<height>1080</height>
+			<texture>semi_trans_back_hidden_menu.png</texture>
+			<visible>!Control.HasFocus(50)+control.isvisible(50)</visible>
+			<animation effect="fade" time="450">visible</animation>
+			<animation effect="fade" time="400">hidden</animation>
+		</control>
+	
+		<control>
+			<type>image</type>
+			<id>0</id>
+			<posY>15</posY>
+			<posX>0</posX>
+			<width>631</width>
+			<height>1044</height>
+			<texture>menu_bg.png</texture>
+			<visible>!Control.HasFocus(50)+control.isvisible(50)</visible>
+    		<animation effect="fade" time="0">WindowClose</animation>
+    		<animation effect="slide" start="-150,0" time="100">visible</animation>
+    		<animation effect="fade" time="50">visible</animation>
+    		<animation effect="fade" time="0">hidden</animation>
+		</control>
+	
+		<control>
+			<description>Menu label</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>128</posX>
+			<posY>114</posY>
+			<label>924</label>
+			<font>Segoe Light12</font>
+			<textcolor>ff6aa5cb</textcolor>
+			<visible>!Control.HasFocus(50)</visible>
+    		<animation effect="fade" time="0">WindowClose</animation>
+    		<animation effect="slide" start="-150,0" time="100">visible</animation>
+    		<animation effect="fade" time="50">visible</animation>
+    		<animation effect="fade" time="0">hidden</animation>
+    	</control>
+
+          <control>
+            <type>group</type>
+            <description>group element</description>
+ 			<visible>!Control.HasFocus(50)+control.isvisible(50)</visible>
+    		<animation effect="fade" time="0">WindowClose</animation>
+    		<animation effect="slide" start="-150,0" time="100">visible</animation>
+    		<animation effect="fade" time="50">visible</animation>
+    		<animation effect="fade" time="0">hidden</animation>
+            <posX>69</posX>
+            <posY>155</posY>
+            <layout>StackLayout(0, Vertical, true)</layout>	
+		
+          <control>
+            <id>2</id>
+            <description>View-As</description>
+            <type>button</type>
+            <onright>50</onright>
+            <onup>90</onup>
+            <ondown>3</ondown>
+            <label>100</label>
+						<textureFocus>hiddenmenu_item_selected.png</textureFocus>
+						<textureNoFocus>-</textureNoFocus>
+						<width>497</width>
+						<height>64</height>
+						<textXOff>58</textXOff>
+						<textYOff>14</textYOff>	
+          </control>
+		  
+          <control>
+            <id>3</id>
+            <description>Sort</description>
+            <type>sortbutton</type>
+            <onright>50</onright>
+            <onup>2</onup>
+            <ondown>6</ondown>
+						<textureFocus>hiddenmenu_item_selected.png</textureFocus>
+						<textureNoFocus>-</textureNoFocus>
+						<width>497</width>
+						<height>64</height>
+						<textXOff>58</textXOff>
+						<textYOff>14</textYOff>	
+						<offsetSortButtonX>430</offsetSortButtonX>
+						<offsetSortButtonY>27</offsetSortButtonY>			
+          </control>
+		  
+          <control>
+            <id>6</id>
+            <description>Views</description>
+            <type>button</type>
+            <onright>50</onright>
+            <onup>3</onup>
+            <ondown>5</ondown>
+            <label>14002</label>
+						<textureFocus>hiddenmenu_item_selected.png</textureFocus>
+						<textureNoFocus>-</textureNoFocus>
+						<width>497</width>
+						<height>64</height>
+						<textXOff>58</textXOff>
+						<textYOff>14</textYOff>	
+          </control>
+		  
+          <control>
+            <id>5</id>
+            <description>Restart</description>
+            <type>button</type>
+            <onright>50</onright>
+            <onup>6</onup>
+            <ondown>8</ondown>
+            <label>#MPEI.Translation.Restart.Label</label>
+						<textureFocus>hiddenmenu_item_selected.png</textureFocus>
+						<textureNoFocus>-</textureNoFocus>
+						<width>497</width>
+						<height>64</height>
+						<textXOff>58</textXOff>
+						<textYOff>14</textYOff>	
+          </control>
+		  
+          <control>
+            <id>8</id>
+            <description>Update all</description>
+            <type>button</type>
+            <onright>50</onright>
+            <onup>5</onup>
+            <ondown>9</ondown>
+            <label>#MPEI.Translation.UpdateAll.Label</label>
+						<textureFocus>hiddenmenu_item_selected.png</textureFocus>
+						<textureNoFocus>-</textureNoFocus>
+						<width>497</width>
+						<height>64</height>
+						<textXOff>58</textXOff>
+						<textYOff>14</textYOff>	
+						<visible>string.contains(#mpei.updates,.::.)</visible>			
+          </control>
+
+          <control>
+            <id>9</id>
+            <description>Download Updates</description>
+            <type>button</type>
+            <onright>50</onright>
+            <onup>8</onup>
+            <ondown>2</ondown>
+            <label>#MPEI.Translation.DownloadUpdates.Label</label>
+						<textureFocus>hiddenmenu_item_selected.png</textureFocus>
+						<textureNoFocus>-</textureNoFocus>
+						<width>497</width>
+						<height>64</height>
+						<textXOff>58</textXOff>
+						<textYOff>14</textYOff>	
+          </control>
+	  
+        </control>
+      </control>
+
+	
+    <control>
+      <id>0</id>
+      <description>Current program title</description>
+      <type>fadelabel</type>
+      <visible>!facadeview.filmstrip+control.hasfocus(50)</visible>
+      <posX>78</posX>
+      <posY>527</posY>
+      <width>541</width>
+      <font>font24</font>
+      <textcolor>ff6aa5cb</textcolor>
+      <label>#MPE.Selected.Version</label>
+      <animation effect="Fade" time="100">WindowOpen</animation>
+      <animation effect="Fade" time="100">WindowClose</animation>
+    </control>
+	
+    <control>
+      <id>0</id>
+      <description>Changelog</description>
+      <type>textboxscrollup</type>
+      <visible>!facadeview.filmstrip+control.hasfocus(50)+!player.hasmedia</visible>
+      <posX>78</posX>
+      <posY>632</posY>
+      <width>541</width>
+      <height>393</height>
+      <animation effect="Fade" time="100">WindowOpen</animation>
+      <animation effect="Fade" time="100">WindowClose</animation>
+      <label>#MPE.Selected.Description</label>
+      <textcolor>ffFFFFFF</textcolor>
+    </control>
+	
+    <control>
+      <id>0</id>
+      <description>Changelog</description>
+      <type>textboxscrollup</type>
+      <visible>!facadeview.filmstrip+control.hasfocus(50)+player.hasmedia</visible>
+      <posX>78</posX>
+      <posY>632</posY>
+      <width>541</width>
+      <height>146</height>
+      <animation effect="Fade" time="100">WindowOpen</animation>
+      <animation effect="Fade" time="100">WindowClose</animation>
+      <label>#MPE.Selected.Description</label>
+      <textcolor>ffFFFFFF</textcolor>
+    </control>
+	
+    <control>
+      <id>1</id>
+      <type>image</type>
+      <visible>Control.HasFocus(50)</visible>
+      <posX>0</posX>
+      <posY>457</posY>
+      <texture>hiddenmenu_tab.png</texture>
+      <animation delay="600" effect="Slide" end="0,0" start="-60,0" time="400" tween="Quadratic">WindowOpen</animation>
+      <animation delay="100" effect="Slide" end="-60,0" start="0,0" time="400" tween="Quadratic">WindowClose</animation>
+    </control>
+	
+    <control>
+      <id>1</id>
+      <description>no preview logo</description>
+      <type>image</type>
+      <visible>facadeview.list +Control.IsVisible(50)</visible>
+      <posX>78</posX>
+      <posY>158</posY>
+      <width>319</width>
+      <height>309</height>
+      <texture>audio_nothumb.png</texture>
+      <animation effect="Fade" time="100">WindowOpen</animation>
+      <animation effect="Fade" time="100">WindowClose</animation>
+      <overlay>yes</overlay>
+      <keepaspectratio>yes</keepaspectratio>
+      <centered>yes</centered>
+    </control>
+	
+    <control>
+      <id>600</id>
+      <description>Plugin logo</description>
+      <type>image</type>
+      <visible>facadeview.list+Control.IsVisible(50)</visible>
+      <posX>78</posX>
+      <posY>158</posY>
+      <width>319</width>
+      <height>309</height>
+      <texture>#selectedthumb</texture>
+      <animation effect="Fade" time="100">WindowOpen</animation>
+      <animation effect="Fade" time="100">WindowClose</animation>
+      <overlay>yes</overlay>
+      <keepaspectratio>yes</keepaspectratio>
+      <centered>yes</centered>
+    </control>
+	
+    <control>
+      <id>0</id>
+      <type>image</type>
+      <visible>facadeview.list+Control.IsVisible(50)</visible>
+      <posX>50</posX>
+      <posY>130</posY>
+      <width>382</width>
+      <height>381</height>
+      <texture>blackborders_music_nowplaying.png</texture>
+      <animation effect="Fade" time="100">WindowOpen</animation>
+      <animation effect="Fade" time="100">WindowClose</animation>
+      <overlay>yes</overlay>
+      <keepaspectratio>yes</keepaspectratio>
+      <centered>yes</centered>
+    </control>
+
+    <import>common.facade.xml</import>	
+	
+  </controls>
+</window>

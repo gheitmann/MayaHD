@@ -1,0 +1,155 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>3007</id>
+  <defaultcontrol>213</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <controls>
+  
+    <control>
+      <description>background</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>247</posX>
+      <posY>767</posY>
+      <width>1418</width>
+      <height>248</height>
+      <texture>tv_zaposd_bg.png</texture>
+    </control>
+	
+    <control>
+      <description>TV Logo</description>
+      <type>image</type>
+      <id>10</id>
+      <posX>323</posX>
+      <posY>806</posY>
+      <width>112</width>
+      <height>112</height>
+      <texture>#TV.View.thumb</texture>
+      <keepaspectratio>yes</keepaspectratio>
+    </control>
+	
+    <control>
+      <description>Programme</description>
+      <type>textbox</type>
+      <id>36</id>
+      <posX>506</posX>
+      <width>988</width>
+      <height>42</height>
+      <posY>806</posY>
+      <label>-</label>
+      <font>Segoe Light18</font>
+    </control>
+	
+    <control>
+      <description>Channel</description>
+      <type>label</type>
+      <id>35</id>
+      <posX>506</posX>
+      <posY>865</posY>
+      <width>988</width>
+      <label>-</label>
+      <font>Segoe Light14</font>
+    </control>
+
+	 <control>
+      <type>label</type>
+      <id>999</id>
+      <description>Clock 24h</description>
+      <posX>1474</posX>
+      <posY>822</posY>
+      <width>202</width>
+      <font>Segoe Light22</font>
+      <align>left</align>
+      <label>#time</label>
+      <textcolor>ff85cffe</textcolor>
+      <visible>![string.contains(#time,AM)|string.contains(#time,PM)]</visible>
+    </control>
+	
+    <control>
+      <description>Start Time Info 24h</description>
+      <type>label</type>
+      <id>101</id>
+      <posX>330</posX>
+      <posY>949</posY>
+      <label>#TV.View.start</label>
+      <align>left</align>
+      <font>font12</font>
+      <visible>![string.contains(#time,AM)|string.contains(#time,PM)]</visible>
+    </control>
+	
+    <control>
+      <description>Start Time Info 12h</description>
+      <type>label</type>
+      <id>101</id>
+      <posX>330</posX>
+      <posY>949</posY>
+      <label>#TV.View.start</label>
+      <align>left</align>
+      <font>font10</font>
+      <visible>[string.contains(#time,AM)|string.contains(#time,PM)]</visible>
+    </control>
+	
+    <control>
+      <description>End Time Info 24h</description>
+      <type>label</type>
+      <id>102</id>
+      <posX>1605</posX>
+      <posY>949</posY>
+      <label>#TV.View.stop</label>
+      <align>right</align>
+      <font>font12</font>
+      <visible>![string.contains(#time,AM)|string.contains(#time,PM)]</visible>
+    </control>
+	
+    <control>
+      <description>End Time Info 12h</description>
+      <type>label</type>
+      <id>102</id>
+      <posX>1605</posX>
+      <posY>949</posY>
+      <label>#TV.View.stop</label>
+      <align>right</align>
+      <font>font10</font>
+      <visible>[string.contains(#time,AM)|string.contains(#time,PM)]</visible>
+    </control>
+	
+    <control>
+      <description>Progress Bar</description>
+      <type>progress</type>
+      <id>1</id>
+      <posX>470</posX>
+      <posY>957</posY>
+      <width>962</width>
+      <height>18</height>
+      <texturebg>-</texturebg>
+      <lefttexture>osd_progress_left.png</lefttexture>
+      <midtexture>osd_progress_mid.png</midtexture>
+      <righttexture>osd_progress_right.png</righttexture>
+      <visible>yes</visible>
+      <label>#TV.View.Percentage</label>
+    </control>
+	
+    <control>
+      <description>rec logo</description>
+      <type>image</type>
+      <id>39</id>
+      <posX>587</posX>
+      <posY>926</posY>
+      <texture>tv_zaposd_rec.png</texture>
+    </control>
+	
+    <control>
+      <description>On tv NEXT</description>
+      <id>37</id>
+      <type>textbox</type>
+      <width>1265</width>
+      <height>52</height>
+      <posX>-2000</posX>
+      <posY>846</posY>
+      <align>left</align>
+      <font>font13</font>
+      <textcolor>FFB2D4F5</textcolor>
+    </control>
+	
+  </controls>
+</window>

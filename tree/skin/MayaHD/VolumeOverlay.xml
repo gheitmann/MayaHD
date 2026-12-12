@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>3004</id>
+  <defaultcontrol>2</defaultcontrol>
+  <controls>
+
+    <!--
+      VolumeOverlay.xml  -  Common.GUIPlugins.GUIMixerOverlay (MP 1.39)
+      The GUI volume overlay is new since MayaHD 1.6.0.0 and had no skin file;
+      GUIMixerOverlay.Init() then set _supportGUIVolume = false and no volume OSD
+      appeared outside the fullscreen windows.  Binds [SkinControl(501/502/503)]:
+      501 background, 502 mute indicator, 503 the bar itself.
+      Uses only textures MayaHD already ships.
+    -->
+
+    <!-- 501: background behind the level bar -->
+    <control>
+      <description>Volume background</description>
+      <type>image</type>
+      <id>501</id>
+      <posX>5</posX>
+      <posY>14</posY>
+      <width>411</width>
+      <height>80</height>
+      <texture>osd_slider_volume_bg.png</texture>
+      <keepaspectratio>no</keepaspectratio>
+      <colordiffuse>ffffffff</colordiffuse>
+    </control>
+
+    <!-- 503: the level bar, 13 frames of 9x3 in volume.states.png -->
+    <control>
+      <description>Volume level bar</description>
+      <type>volumebar</type>
+      <id>503</id>
+      <posX>89</posX>
+      <posY>37</posY>
+      <align>left</align>
+      <height>35</height>
+      <imageHeight>3</imageHeight>
+      <width>270</width>
+      <texture>volume.states.png</texture>
+      <colordiffuse>ffffffff</colordiffuse>
+    </control>
+
+    <!-- 502: mute indicator, shown instead of the bar while muted -->
+    <control>
+      <description>Mute indicator</description>
+      <type>image</type>
+      <id>502</id>
+      <posX>5</posX>
+      <posY>13</posY>
+      <width>48</width>
+      <height>48</height>
+      <texture>osdaudiomutenf.png</texture>
+      <colordiffuse>ffffffff</colordiffuse>
+    </control>
+
+  </controls>
+</window>

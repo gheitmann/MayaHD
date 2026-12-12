@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+	<controls>
+
+		<!-- Media logos [List View] -->
+		<control>
+			<description>Video Codec</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>1090</posX>
+			<posY>897</posY>
+			<width>90</width>
+			<height>40</height>
+			<texture>Logos\video\#MovingPictures.LocalMedia.videocodec.png</texture>
+			<visible>!Control.IsVisible(50)+ !Control.IsVisible(51) + !Control.HasFocus(10003)</visible>
+		</control>
+
+		<control>
+			<description>Video Resolution</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>1180</posX>
+			<posY>897</posY>
+			<width>90</width>
+			<height>40</height>
+			<texture>Logos\resolution\#MovingPictures.LocalMedia.videoresolution.png</texture>
+			<visible>!Control.IsVisible(50)+ !Control.IsVisible(51) + !Control.HasFocus(10003)</visible>
+		</control>
+
+		<control>
+			<description>Video Aspect Ratio</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>1270</posX>
+			<posY>897</posY>
+			<width>90</width>
+			<height>40</height>
+			<texture>Logos\aspectratio\#MovingPictures.LocalMedia.videoaspectratio.png</texture>
+			<visible>!Control.IsVisible(50)+ !Control.IsVisible(51) + !Control.HasFocus(10003)</visible>
+		</control>
+
+		<control>
+			<description>Audio Codec</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>1360</posX>
+			<posY>897</posY>
+			<width>90</width>
+			<height>40</height>
+			<texture>Logos\audio\#MovingPictures.LocalMedia.audiocodec.png</texture>
+			<visible>!Control.IsVisible(50)+ !Control.IsVisible(51) + !Control.HasFocus(10003)</visible>
+		</control>
+
+		<control>
+			<description>Audio Channels</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>1450</posX>
+			<posY>897</posY>
+			<width>90</width>
+			<height>40</height>
+			<texture>Logos\audio\#MovingPictures.LocalMedia.audiochannels.png</texture>
+			<visible>!Control.IsVisible(50)+ !Control.IsVisible(51) + !Control.HasFocus(10003)</visible>
+		</control>
+
+		<control>
+			<description>Subtitles</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>1535</posX>
+			<posY>897</posY>
+			<width>90</width>
+			<height>40</height>
+			<texture>Logos\subtitles\#MovingPictures.LocalMedia.Subtitles.png</texture>
+			<visible>!Control.IsVisible(50)+ !Control.IsVisible(51) + !Control.HasFocus(10003)</visible>
+		</control>
+	
+	</controls>
+</window>

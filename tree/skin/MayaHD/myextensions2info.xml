@@ -1,0 +1,357 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>804</id>
+  <defaultcontrol>50</defaultcontrol>
+  <allowoverlay>yes</allowoverlay>
+  <define>#header.label:14001</define>
+  <define>#header.background:hover_extensions.png</define>
+  <controls>
+  
+    <import>common.window.background.xml</import>
+    <import>common.time.xml</import>
+	
+    <control>
+      <id>1</id>
+      <type>label</type>
+      <description>Header label</description>
+      <posX>185</posX>
+      <posY>28</posY>
+      <width>500</width>
+      <label>#header.label</label>	  
+      <font>Segoe Light22</font>
+      <textcolor>ff6aa5cb</textcolor>
+      <animation effect="Fade" time="200">WindowOpen</animation>
+      <animation effect="Fade" time="200">WindowClose</animation>
+    </control>
+	
+	
+    <control>
+      <type>group</type>
+      <dimColor>ffffffff</dimColor>
+      <animation effect="Fade" time="100">WindowOpen</animation>
+      <animation effect="Fade" time="100">WindowClose</animation>
+      <control>
+        <type>fadelabel</type>
+        <posX>778</posX>
+        <posY>199</posY>
+        <width>983</width>
+        <font>Segoe Light22</font>
+        <label>#MPE.Selected.Name</label>
+        <animation effect="Fade" time="100">WindowOpen</animation>
+        <animation effect="Fade" time="100">WindowClose</animation>
+        <valign>middle</valign>
+      </control>
+
+    <control>
+      <id>1</id>
+      <description>no preview logo</description>
+      <type>image</type>
+      <visible>Control.IsVisible(50)</visible>
+      <type>image</type>
+      <posX>761</posX>
+      <posY>275</posY>
+      <width>319</width>
+      <height>309</height>
+      <texture>audio_nothumb.png</texture>
+      <overlay>yes</overlay>
+      <keepaspectratio>yes</keepaspectratio>
+      <centered>yes</centered>
+    </control>
+	
+      <control>
+        <id>0</id>
+        <type>image</type>
+        <posX>761</posX>
+        <posY>275</posY>
+        <width>319</width>
+        <height>309</height>
+        <texture>#MPE.Selected.Icon</texture>
+        <keepaspectratio>yes</keepaspectratio>
+        <centered>yes</centered>
+      </control>
+	  
+      <control>
+        <id>0</id>
+        <type>image</type>
+        <posX>730</posX>
+        <posY>239</posY>
+        <width>382</width>
+        <height>381</height>
+        <texture>blackborders_music_nowplaying.png</texture>
+      </control>
+	  
+      <control>
+        <type>fadelabel</type>
+        <posX>1152</posX>
+        <posY>290</posY>
+        <width>604</width>
+        <font>font18</font>
+		<textcolor>ff6aa5cb</textcolor>		
+        <label>#MPEI.Translation.Version.Label: #MPE.Selected.Version</label>
+      </control>
+	  
+      <control>
+        <type>fadelabel</type>
+        <posX>1152</posX>
+        <posY>360</posY>
+        <width>604</width>
+        <font>font16</font>
+        <label>#MPEI.Translation.Author.Label: #MPE.Selected.Author</label>
+      </control>
+	  
+      <control>
+        <type>fadelabel</type>
+        <posX>1152</posX>
+        <posY>430</posY>
+        <width>604</width>
+        <font>font16</font>
+        <textcolor>ffffffff</textcolor>
+        <label>#MPEI.Translation.ReleaseDate.Label: #MPE.Selected.ReleaseDate</label>
+      </control>
+	  
+      <control>
+        <type>fadelabel</type>
+        <posX>1155</posX>
+        <posY>500</posY>
+        <width>604</width>
+        <font>font16</font>
+        <label>#MPEI.Translation.Id.Label: #MPE.Selected.Id</label>
+      </control>
+	  
+      <control>
+        <type>textboxscrollup</type>
+        <posX>759</posX>
+        <posY>618</posY>
+        <width>997</width>
+        <height>351</height>
+        <label>#MPE.Selected.Description</label>
+      </control>
+	  
+      <control>
+        <type>image</type>
+        <visible>string.equals(#MPE.Selected.haveupdate,true)</visible>
+        <posX>1799</posX>
+        <posY>35</posY>
+        <width>70</width>
+        <height>70</height>
+        <texture>extension_update.png</texture>
+		
+      </control>
+    </control>
+	
+    <!--            :: HIDDEN MENU ::            -->
+	
+	<control>
+		<type>actiongroup</type>
+		<description>action menu</description>
+		<defaultcontrol>2</defaultcontrol>
+		<onexit>50</onexit>
+		<dimColor>00ffffff</dimColor>
+		<buttonX>0</buttonX>
+		<buttonY>0</buttonY>
+		<buttonwidth>521</buttonwidth>
+		<buttonheight>1080</buttonheight>
+		
+		<control>
+			<type>image</type>
+			<id>0</id>
+			<width>1920</width>
+			<height>1080</height>
+			<texture>semi_trans_back_hidden_menu.png</texture>
+			<visible>!Control.HasFocus(50)+control.isvisible(50)</visible>
+			<animation effect="fade" time="450">visible</animation>
+			<animation effect="fade" time="400">hidden</animation>
+		</control>
+	
+		<control>
+			<type>image</type>
+			<id>0</id>
+			<posY>15</posY>
+			<posX>0</posX>
+			<width>631</width>
+			<height>1044</height>
+			<texture>menu_bg.png</texture>
+			<visible>!Control.HasFocus(50)+control.isvisible(50)</visible>
+    	<animation effect="fade" time="0">WindowClose</animation>
+    	<animation effect="slide" start="-150,0" time="100">visible</animation>
+    	<animation effect="fade" time="50">visible</animation>
+    	<animation effect="fade" time="0">hidden</animation>
+		</control>
+
+		<control>
+			<description>Menu label</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>128</posX>
+			<posY>114</posY>
+			<label>924</label>
+			<font>Segoe Light12</font>
+			<textcolor>ff6aa5cb</textcolor>
+			<visible>!Control.HasFocus(50)+control.isvisible(50)</visible>
+    	<animation effect="fade" time="0">WindowClose</animation>
+    	<animation effect="slide" start="-150,0" time="100">visible</animation>
+    	<animation effect="fade" time="50">visible</animation>
+    	<animation effect="fade" time="0">hidden</animation>
+    </control>
+
+          <control>
+            <type>group</type>
+            <description>group element</description>
+						<visible>!Control.HasFocus(50)+control.isvisible(50)</visible>
+						<animation effect="fade" time="0">WindowClose</animation>
+						<animation effect="slide" start="-150,0" time="100">visible</animation>
+						<animation effect="fade" time="50">visible</animation>
+						<animation effect="fade" time="0">hidden</animation>
+            <posX>69</posX>
+            <posY>155</posY>
+            <layout>StackLayout(0, Vertical, true)</layout>	
+		
+          <control>
+            <id>2</id>
+            <description>Install</description>
+            <type>button</type>
+            <onright>50</onright>
+            <onup>8</onup>
+            <ondown>3</ondown>			
+            <visible>!string.equals(#MPE.Selected.isinstalled,true)</visible>
+            <label>#MPEI.Translation.Install.Label</label>
+						<textureFocus>hiddenmenu_item_selected.png</textureFocus>
+						<textureNoFocus>-</textureNoFocus>
+						<width>497</width>
+						<height>64</height>
+						<textXOff>58</textXOff>
+						<textYOff>14</textYOff>			
+          </control>
+		  
+          <control>
+            <id>3</id>
+            <description>UnInstall</description>
+            <type>button</type>
+            <onright>50</onright>
+            <onup>2</onup>
+            <ondown>4</ondown>			
+            <visible>string.equals(#MPE.Selected.isinstalled,true)</visible>
+            <label>#MPEI.Translation.Uninstall.Label</label>
+						<textureFocus>hiddenmenu_item_selected.png</textureFocus>
+						<textureNoFocus>-</textureNoFocus>
+						<width>497</width>
+						<height>64</height>
+						<textXOff>58</textXOff>
+						<textYOff>14</textYOff>		
+          </control>
+		  
+          <control>
+            <id>4</id>
+            <description>Update</description>
+            <type>button</type>
+            <onright>50</onright>
+            <onup>3</onup>
+            <ondown>5</ondown>			
+            <visible>string.equals(#MPE.Selected.haveupdate,true)</visible>
+            <label>#MPEI.Translation.Update.Label</label>
+						<textureFocus>hiddenmenu_item_selected.png</textureFocus>
+						<textureNoFocus>-</textureNoFocus>
+						<width>497</width>
+						<height>64</height>
+						<textXOff>58</textXOff>
+						<textYOff>14</textYOff>	
+          </control>
+		  
+          <control>
+            <id>5</id>
+            <description>Disable</description>
+            <type>button</type>
+            <onright>50</onright>
+            <onup>4</onup>
+            <ondown>6</ondown>			
+            <visible>string.equals(#MPE.Selected.IsEnabled,true)</visible>
+            <label>#MPEI.Translation.Disable.Label</label>
+						<textureFocus>hiddenmenu_item_selected.png</textureFocus>
+						<textureNoFocus>-</textureNoFocus>
+						<width>497</width>
+						<height>64</height>
+						<textXOff>58</textXOff>
+						<textYOff>14</textYOff>	
+          </control>
+		  
+          <control>
+            <id>6</id>
+            <description>Enable</description>
+            <type>button</type>
+            <onright>50</onright>
+            <onup>5</onup>
+            <ondown>7</ondown>			
+            <visible>string.equals(#MPE.Selected.IsDisabled,true)</visible>
+            <label>#MPEI.Translation.Enable.Label</label>
+						<textureFocus>hiddenmenu_item_selected.png</textureFocus>
+						<textureNoFocus>-</textureNoFocus>
+						<width>497</width>
+						<height>64</height>
+						<textXOff>58</textXOff>
+						<textYOff>14</textYOff>	
+          </control>
+
+          <control>
+            <id>7</id>
+            <description>Settings</description>
+            <type>button</type>
+            <onright>50</onright>
+            <onup>6</onup>
+            <ondown>8</ondown>			
+            <visible>string.equals(#MPE.Selected.HaveSettings,true)</visible>
+            <label>#MPEI.Translation.Settings.Label</label>
+						<textureFocus>hiddenmenu_item_selected.png</textureFocus>
+						<textureNoFocus>-</textureNoFocus>
+						<width>497</width>
+						<height>64</height>
+						<textXOff>58</textXOff>
+						<textYOff>14</textYOff>	
+          </control>
+		  
+          <control>
+            <id>8</id>
+            <description>ChangeLog</description>
+            <type>button</type>
+            <onright>50</onright>
+            <onup>7</onup>
+            <ondown>2</ondown>			
+            <label>#MPEI.Translation.ChangeLog.Label</label>
+						<textureFocus>hiddenmenu_item_selected.png</textureFocus>
+						<textureNoFocus>-</textureNoFocus>
+						<width>497</width>
+						<height>64</height>
+						<textXOff>58</textXOff>
+						<textYOff>14</textYOff>	
+          </control>
+		  
+        </control>
+      </control>
+	  
+	
+    <control>
+      <id>50</id>
+      <description>DUMMY BUTTON</description>
+      <type>button</type>
+      <onleft>8</onleft>
+      <onright>8</onright>
+      <posX>674</posX>
+      <posY>0</posY>
+      <width>1124</width>
+      <height>1012</height>
+      <textureFocus>-</textureFocus>
+      <textureNoFocus>-</textureNoFocus>
+    </control>
+	
+    <control>
+      <id>1</id>
+      <type>image</type>
+      <visible>Control.HasFocus(50)</visible>
+      <posX>0</posX>
+      <posY>440</posY>
+      <texture>hiddenmenu_tab.png</texture>
+      <animation delay="600" effect="Slide" end="0,0" start="-60,0" time="400" tween="Quadratic">WindowOpen</animation>
+      <animation delay="100" effect="Slide" end="-60,0" start="0,0" time="400" tween="Quadratic">WindowClose</animation>
+    </control>
+	
+  </controls>
+</window>

@@ -1,0 +1,167 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+	<id>87258</id>
+	<defaultcontrol>10</defaultcontrol>
+	<allowoverlay>no</allowoverlay>
+	<define>#header.label:Trakt</define>
+	<define>#header.background:hover_trakt.png</define>	
+	<controls>
+	
+    <!--            :: BACKGROUNDS ::           	 -->
+
+    <import>Trakt.Common.Background.xml</import>
+    <import>common.time.xml</import>
+	
+    <control>
+      <id>1</id>
+      <type>label</type>
+      <description>Header label</description>
+      <posX>185</posX>
+      <posY>28</posY>
+      <width>500</width>
+      <label>#header.label</label>	  
+      <font>Segoe Light22</font>
+      <textcolor>ff6aa5cb</textcolor>
+      <animation effect="Fade" time="200">WindowOpen</animation>
+      <animation effect="Fade" time="200">WindowClose</animation>
+    </control>
+	
+    <control>
+      <type>group</type>
+      <layout>StackLayout</layout>
+      <description>group element</description>
+      <posX>55</posX>
+      <posY>178</posY>
+      <width>394</width>
+      <layout>StackLayout(7, Vertical, true)</layout>		
+      <animation effect="Fade" time="250">WindowOpen</animation>
+      <animation effect="Fade" time="250">WindowClose</animation>			
+
+      <control>
+        <description>Search</description>
+        <type>button</type>
+        <id>10</id>
+        <label>#Trakt.Translation.Search.Label</label>
+				<textureFocus>settings_button_focus.png</textureFocus>
+				<textureNoFocus>settings_button_nofocus.png</textureNoFocus>				
+        <hyperlink>874001</hyperlink>
+				<onup>21</onup>		
+				<onleft>98300</onleft>				
+				<onright>98300</onright>						
+      </control>
+			
+      <control>
+        <description>User Profile</description>
+        <type>button</type>
+        <id>2</id>
+        <label>#Trakt.Translation.Profile.Label</label>
+				<textureFocus>settings_button_focus.png</textureFocus>
+				<textureNoFocus>settings_button_nofocus.png</textureNoFocus>					
+        <hyperlink>87400</hyperlink>
+				<onleft>98300</onleft>				
+				<onright>98300</onright>						
+      </control>
+			
+			<control>
+				<description>Calendar</description>
+				<type>button</type>
+				<id>3</id>
+				<label>#Trakt.Translation.Calendar.Label</label>
+				<textureFocus>settings_button_focus.png</textureFocus>
+				<textureNoFocus>settings_button_nofocus.png</textureNoFocus>					
+				<hyperlink>87259</hyperlink>
+				<onleft>98300</onleft>				
+				<onright>98300</onright>								
+			</control>
+			
+			<control>
+				<description>Network</description>
+				<type>button</type>
+				<id>4</id>
+				<hyperlink>87283</hyperlink>
+				<label>#Trakt.Translation.Network.Label</label>
+				<textureFocus>settings_button_focus.png</textureFocus>
+				<textureNoFocus>settings_button_nofocus.png</textureNoFocus>					
+				<onright>98300</onright>	
+				<onleft>98300</onleft>											
+			</control>
+			
+			<control>
+				<description>Recommendations</description>
+				<type>button</type>
+				<id>5</id>
+				<hyperlink>87261</hyperlink>
+				<label>#Trakt.Translation.Recommendations.Label</label>		
+				<textureFocus>settings_button_focus.png</textureFocus>
+				<textureNoFocus>settings_button_nofocus.png</textureNoFocus>					
+				<onleft>98300</onleft>				
+				<onright>98300</onright>									
+			</control>
+			
+			<control>
+				<description>Trending</description>
+				<type>button</type>
+				<id>6</id>
+				<hyperlink>87264</hyperlink>
+				<label>#Trakt.Translation.Trending.Label</label>
+				<textureFocus>settings_button_focus.png</textureFocus>
+				<textureNoFocus>settings_button_nofocus.png</textureNoFocus>					
+				<onleft>98300</onleft>				
+				<onright>98300</onright>								
+			</control>
+			
+			<control>
+				<description>Watch List</description>
+				<type>button</type>
+				<id>7</id>
+				<hyperlink>87267</hyperlink>
+				<label>#Trakt.Translation.WatchList.Label</label>
+				<textureFocus>settings_button_focus.png</textureFocus>
+				<textureNoFocus>settings_button_nofocus.png</textureNoFocus>					
+				<onleft>98300</onleft>				
+				<onright>98300</onright>								
+			</control>
+			
+			<control>
+				<description>Lists</description>
+				<type>button</type>
+				<id>8</id>
+				<hyperlink>87275</hyperlink>
+				<label>#Trakt.Translation.Lists.Label</label>
+				<textureFocus>settings_button_focus.png</textureFocus>
+				<textureNoFocus>settings_button_nofocus.png</textureNoFocus>					
+				<onleft>98300</onleft>				
+				<onright>98300</onright>									
+			</control>			
+			
+			<control>
+				<description>Settings</description>
+				<type>button</type>
+				<id>9</id>
+				<label>#Trakt.Translation.Settings.Label</label>
+				<textureFocus>settings_button_focus.png</textureFocus>
+				<textureNoFocus>settings_button_nofocus.png</textureNoFocus>					
+				<hyperlink>87271</hyperlink>
+				<onleft>98300</onleft>				
+				<onright>98300</onright>	
+        <ondown>99</ondown>						
+			</control>
+			
+			<control>
+				<description>MPEIUPDATE:a9c3845a_8718_4712_85cc_26f56520bb9a</description>
+				<type>button</type>
+				<id>99</id>
+				<label>#MPEI.Translation.Update.Label</label>
+				<textureFocus>settings_button_focus.png</textureFocus>
+				<textureNoFocus>settings_button_nofocus.png</textureNoFocus>					
+				<ondown>98302</ondown>
+				<onleft>98300</onleft>				
+				<onright>98300</onright>									
+				<visible>string.equals(#mpei.a9c3845a_8718_4712_85cc_26f56520bb9a.haveupdate, true)+!control.hasfocus(98)</visible>			
+			</control>			
+		</control>
+
+		<import>Trakt.Dashboard.xml</import>
+		
+	</controls>
+</window>

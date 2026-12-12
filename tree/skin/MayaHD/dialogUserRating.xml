@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>2022</id>
+  <defaultcontrol>10</defaultcontrol>
+  <allowoverlay>yes</allowoverlay>
+  <controls>
+
+    <import>common.dialog.xml</import>
+
+    <!--
+      dialogUserRating.xml  -  GUIDialogUserRating (MP 1.39)
+      MayaHD 1.6.0.0 only shipped dialogGeneralRating.xml (5 stars, checkbutton).
+      1.39 loads \dialogUserRating.xml and binds GUICheckMarkControl on ids 100-109,
+      so the star row has to be 10 checkmarks.  Geometry follows MayaHD's dialog
+      body (x 574..1344, y 299..779) and reuses the skin's own star textures.
+    -->
+
+    <!-- star row: 10 stars, 32x27, 52 px pitch, centred on the dialog body -->
+    <control>
+      <description>1 Star</description>
+      <type>checkmark</type>
+      <id>100</id>
+      <posX>832</posX>
+      <posY>690</posY>
+      <width>32</width>
+      <height>27</height>
+      <textureCheckmark>starwhite.png</textureCheckmark>
+      <textureCheckmarkNoFocus>stargrey.png</textureCheckmarkNoFocus>
+      <onup>10</onup>
+      <ondown>10</ondown>
+      <onright>101</onright>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="400">WindowClose</animation>
+      <animation effect="zoom" delay="100" tween="elastic" easing="out" start="95,95" end="100,100" center="683,384" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>2 Star</description>
+      <type>checkmark</type>
+      <id>101</id>
+      <posX>884</posX>
+      <posY>690</posY>
+      <width>32</width>
+      <height>27</height>
+      <textureCheckmark>starwhite.png</textureCheckmark>
+      <textureCheckmarkNoFocus>stargrey.png</textureCheckmarkNoFocus>
+      <onup>10</onup>
+      <ondown>10</ondown>
+      <onright>102</onright>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="400">WindowClose</animation>
+      <animation effect="zoom" delay="100" tween="elastic" easing="out" start="95,95" end="100,100" center="683,384" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>3 Star</description>
+      <type>checkmark</type>
+      <id>102</id>
+      <posX>936</posX>
+      <posY>690</posY>
+      <width>32</width>
+      <height>27</height>
+      <textureCheckmark>starwhite.png</textureCheckmark>
+      <textureCheckmarkNoFocus>stargrey.png</textureCheckmarkNoFocus>
+      <onup>10</onup>
+      <ondown>10</ondown>
+      <onright>103</onright>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="400">WindowClose</animation>
+      <animation effect="zoom" delay="100" tween="elastic" easing="out" start="95,95" end="100,100" center="683,384" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>4 Star</description>
+      <type>checkmark</type>
+      <id>103</id>
+      <posX>988</posX>
+      <posY>690</posY>
+      <width>32</width>
+      <height>27</height>
+      <textureCheckmark>starwhite.png</textureCheckmark>
+      <textureCheckmarkNoFocus>stargrey.png</textureCheckmarkNoFocus>
+      <onup>10</onup>
+      <ondown>10</ondown>
+      <onright>104</onright>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="400">WindowClose</animation>
+      <animation effect="zoom" delay="100" tween="elastic" easing="out" start="95,95" end="100,100" center="683,384" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>5 Star</description>
+      <type>checkmark</type>
+      <id>104</id>
+      <posX>1040</posX>
+      <posY>690</posY>
+      <width>32</width>
+      <height>27</height>
+      <textureCheckmark>starwhite.png</textureCheckmark>
+      <textureCheckmarkNoFocus>stargrey.png</textureCheckmarkNoFocus>
+      <onup>10</onup>
+      <ondown>10</ondown>
+      <onright>105</onright>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="400">WindowClose</animation>
+      <animation effect="zoom" delay="100" tween="elastic" easing="out" start="95,95" end="100,100" center="683,384" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>6 Star</description>
+      <type>checkmark</type>
+      <id>105</id>
+      <posX>1092</posX>
+      <posY>690</posY>
+      <width>32</width>
+      <height>27</height>
+      <textureCheckmark>starwhite.png</textureCheckmark>
+      <textureCheckmarkNoFocus>stargrey.png</textureCheckmarkNoFocus>
+      <onup>10</onup>
+      <ondown>10</ondown>
+      <onright>106</onright>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="400">WindowClose</animation>
+      <animation effect="zoom" delay="100" tween="elastic" easing="out" start="95,95" end="100,100" center="683,384" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>7 Star</description>
+      <type>checkmark</type>
+      <id>106</id>
+      <posX>1144</posX>
+      <posY>690</posY>
+      <width>32</width>
+      <height>27</height>
+      <textureCheckmark>starwhite.png</textureCheckmark>
+      <textureCheckmarkNoFocus>stargrey.png</textureCheckmarkNoFocus>
+      <onup>10</onup>
+      <ondown>10</ondown>
+      <onright>107</onright>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="400">WindowClose</animation>
+      <animation effect="zoom" delay="100" tween="elastic" easing="out" start="95,95" end="100,100" center="683,384" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>8 Star</description>
+      <type>checkmark</type>
+      <id>107</id>
+      <posX>1196</posX>
+      <posY>690</posY>
+      <width>32</width>
+      <height>27</height>
+      <textureCheckmark>starwhite.png</textureCheckmark>
+      <textureCheckmarkNoFocus>stargrey.png</textureCheckmarkNoFocus>
+      <onup>10</onup>
+      <ondown>10</ondown>
+      <onright>108</onright>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="400">WindowClose</animation>
+      <animation effect="zoom" delay="100" tween="elastic" easing="out" start="95,95" end="100,100" center="683,384" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>9 Star</description>
+      <type>checkmark</type>
+      <id>108</id>
+      <posX>1248</posX>
+      <posY>690</posY>
+      <width>32</width>
+      <height>27</height>
+      <textureCheckmark>starwhite.png</textureCheckmark>
+      <textureCheckmarkNoFocus>stargrey.png</textureCheckmarkNoFocus>
+      <onup>10</onup>
+      <ondown>10</ondown>
+      <onright>109</onright>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="400">WindowClose</animation>
+      <animation effect="zoom" delay="100" tween="elastic" easing="out" start="95,95" end="100,100" center="683,384" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>10 Star</description>
+      <type>checkmark</type>
+      <id>109</id>
+      <posX>1300</posX>
+      <posY>690</posY>
+      <width>32</width>
+      <height>27</height>
+      <textureCheckmark>starwhite.png</textureCheckmark>
+      <textureCheckmarkNoFocus>stargrey.png</textureCheckmarkNoFocus>
+      <onup>10</onup>
+      <ondown>10</ondown>
+      <onleft>108</onleft>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="400">WindowClose</animation>
+      <animation effect="zoom" delay="100" tween="elastic" easing="out" start="95,95" end="100,100" center="683,384" time="550">WindowOpen</animation>
+    </control>
+
+    <!-- dialog text (GUIDialogUserRating.Text -> [SkinControl(6)]) -->
+    <control>
+      <description>Rating prompt text</description>
+      <type>fadelabel</type>
+      <id>6</id>
+      <posX>660</posX>
+      <posY>652</posY>
+      <width>598</width>
+      <label>-</label>
+      <font>font12</font>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="400">WindowClose</animation>
+      <animation effect="zoom" delay="100" tween="elastic" easing="out" start="95,95" end="100,100" center="683,384" time="550">WindowOpen</animation>
+    </control>
+
+    <!-- selected rating, e.g. "(1) Rating 7 / 10" -->
+    <control>
+      <description>Selected Rating</description>
+      <type>label</type>
+      <id>7</id>
+      <posX>660</posX>
+      <posY>738</posY>
+      <width>598</width>
+      <align>center</align>
+      <font>font12</font>
+      <textcolor>ffb2d4f5</textcolor>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="400">WindowClose</animation>
+      <animation effect="zoom" delay="100" tween="elastic" easing="out" start="95,95" end="100,100" center="683,384" time="550">WindowOpen</animation>
+    </control>
+
+  </controls>
+</window>
