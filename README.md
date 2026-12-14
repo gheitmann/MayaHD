@@ -1,48 +1,49 @@
-# MayaHD für MediaPortal 1.39
+# MayaHD for MediaPortal 1.39
 
-Inoffizieller Port des Skins **MayaHD** (Team Maya: joostzilla, ncoh, dlarge500) auf
-MediaPortal 1.39. Ausgangspunkt ist die letzte veröffentlichte Fassung 1.7.0.0.
+Unofficial port of the **MayaHD** skin (Team Maya: joostzilla, ncoh, dlarge500) to
+MediaPortal 1.39. The starting point is the last released version 1.7.0.0.
 
-## Stand
+## Status
 
-| Punkt | Wert |
+| Item | Value |
 |---|---|
-| Skin-Dateien | 2.306 (inkl. Media) |
-| XML beim Audit | 479, 0 Parse-Fehler |
-| Bilder | 1.771, keines über 1920 px (Texturgrenze) |
-| Fenster im Lauf | Basic Home und klassisches Home laden, 0 Typfehler im Log |
-| Paket | `MayaHD-1.8.0.0-MP139.mpe1`, 97,4 MB, GUID `6c2951fd-0cb9-4d3d-b575-6992f429fe1c` |
+| Skin files | 2,306 (including media) |
+| XML at audit | 479, 0 parse errors |
+| Images | 1,771, none above 1920 px (texture limit) |
+| Windows in the run | Basic Home and classic Home load, 0 type errors in the log |
+| Package | `MayaHD-1.8.0.0-MP139.mpe1`, 97.4 MB, GUID `6c2951fd-0cb9-4d3d-b575-6992f429fe1c` |
 
-## Was seit 1.7.0.0 gemacht wurde
+## What changed since 1.7.0.0
 
-- **Fehlende Texturen ergänzt:** 26 Dateien aus Titan, aMPed und Titanius übernommen
-  (Scrollbars, OSD-Buttons, Wetter-Grafiken, Musik-Visualisierung). 6 Namen ohne
-  Quelle wurden als transparente Platzhalter angelegt, vier davon sind Hintergründe
-  und wurden mit dem Skin-Hintergrund gefüllt.
-- **Fontname korrigiert:** `<font>-</font>` in den OSD-Fenstern zeigt auf `font12`.
-- **Paket neu gebaut:** Beschreibung aus dem bewährten aMPed-Skelett, Dateiliste von
-  MpeCore (`MpeIndex.exe`) indexiert, UniqueFileList = 2.306 Einträge.
-- **Isoliert geprüft:** Installation schreibt 2.306 Dateien, Deinstallation räumt
-  auf 0 Dateien zurück, Registrierung wird entfernt.
+- **Missing textures added:** 26 files taken from Titan, aMPed and Titanius
+  (scrollbars, OSD buttons, weather graphics, music visualisation). Six names
+  without a source were created as transparent placeholders; four of them are
+  backgrounds and were filled with the skin background.
+- **Font name fixed:** `<font>-</font>` in the OSD windows points to `font12`.
+- **Package rebuilt:** description taken from the proven aMPed skeleton, file list
+  indexed by MpeCore (`MpeIndex.exe`), UniqueFileList = 2,306 entries.
+- **Verified in isolation:** installation writes 2,306 files, uninstallation
+  returns to 0 files and removes the registration.
 
-## Bekannte Grenzen
+## Known limitations
 
-- Das **Basic Home** bleibt in 1.39 leer: es erscheinen nur Hintergrund, MENU-Tab
-  und ein nicht aufgelöstes Plugin-Label (`#SleepControlCounter`). Das klassische
-  Home (`startbasichome = no`) ist vollständig. Ursache ist nicht der Skin-Port,
-  sondern die Plugin-Abhängigkeiten der Kacheln (Moving Pictures, MP-TVSeries,
-  Fanart Handler, InfoService).
-- Live-TV, EPG und Aufnahmen sind ungetestet, weil im Testclient kein TV-Service läuft.
+- **Basic Home** stays empty in 1.39: only the background, the MENU tab and one
+  unresolved plugin label (`#SleepControlCounter`) appear. The classic Home
+  (`startbasichome = no`) is complete. The cause is not the skin port but the
+  plugin dependencies of the tiles (Moving Pictures, MP-TVSeries, Fanart Handler,
+  InfoService).
+- Live TV, EPG and recordings are untested, because no TV service runs in the test
+  client.
 
 ## Installation
 
-Über den Extension Manager: **File → Install package** und die `.mpe1` wählen.
-Die Erweiterungsliste im MPE führt MayaHD nicht, ein Update aus der Liste gibt es
-deshalb nicht.
+Via the Extension Manager: **File -> Install package** and pick the `.mpe1`.
+The extension list in MPE does not contain MayaHD, so there is no update path
+through that list.
 
-## Herkunft und Rechte
+## Origin and rights
 
-Original: MayaHD von Team Maya, veröffentlicht im MediaPortal-Forum
-(https://forum.team-mediaportal.com/forums/maya.520/) unter GPL.
-Grafiken, Themes und Namen gehören den jeweiligen Autoren. Dieser Port ändert nur
-die Kompatibilität zu MediaPortal 1.39 sowie fehlende Dateiverweise.
+Original: MayaHD by Team Maya, published in the MediaPortal forum
+(https://forum.team-mediaportal.com/forums/maya.520/) under GPL.
+Graphics, themes and names belong to their respective authors. This port only
+changes compatibility with MediaPortal 1.39 and missing file references.
