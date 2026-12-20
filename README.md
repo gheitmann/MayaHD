@@ -1,7 +1,7 @@
 # MayaHD for MediaPortal 1.39
 
 Unofficial port of the **MayaHD** skin (Team Maya: joostzilla, ncoh, dlarge500) to
-MediaPortal 1.39. The starting point is the last released version 1.7.0.0.
+MediaPortal 1.39. Based on the last public release 1.7.0.0.
 
 ## Status
 
@@ -9,41 +9,35 @@ MediaPortal 1.39. The starting point is the last released version 1.7.0.0.
 |---|---|
 | Skin files | 2,306 (including media) |
 | XML at audit | 479, 0 parse errors |
-| Images | 1,771, none above 1920 px (texture limit) |
-| Windows in the run | Basic Home and classic Home load, 0 type errors in the log |
-| Package | `MayaHD-1.8.0.0-MP139.mpe1`, 97.4 MB, GUID `6c2951fd-0cb9-4d3d-b575-6992f429fe1c` |
+| Images | 1,771, none over 1920 px |
+| Windows in run | Basic Home and classic Home load with functional menus, 0 type errors in log |
+| Package | `MayaHD-1.8.0.1-MP139.mpe1`, 97.4 MB, GUID `6c2951fd-0cb9-4d3d-b575-6992f429fe1c` |
 
-## What changed since 1.7.0.0
+## Changes since 1.7.0.0
 
-- **Missing textures added:** 26 files taken from Titan, aMPed and Titanius
-  (scrollbars, OSD buttons, weather graphics, music visualisation). Six names
-  without a source were created as transparent placeholders; four of them are
-  backgrounds and were filled with the skin background.
-- **Font name fixed:** `<font>-</font>` in the OSD windows points to `font12`.
-- **Package rebuilt:** description taken from the proven aMPed skeleton, file list
-  indexed by MpeCore (`MpeIndex.exe`), UniqueFileList = 2,306 entries.
-- **Verified in isolation:** installation writes 2,306 files, uninstallation
-  returns to 0 files and removes the registration.
+- 1.8.0.0: missing textures from Titan, aMPed and Titanius; fontname fix; package
+  rebuilt with the MpeCore-indexed file list; isolated install/uninstall check.
+- 1.8.0.1: Basic Home and classic Home menus replaced with static MediaPortal
+  button menus (My TV, Videos, Music, Pictures, Plugins, Settings, Radio). The
+  original AvalonEditor-style `#homeitem`/`#subitem` properties are not populated
+  when MayaHD is the active skin, which left both Home windows empty; the static
+  menus remove that dependency. Basic Home now also shows clock and date.
 
-## Known limitations
+## Known limits
 
-- **Basic Home** stays empty in 1.39: only the background, the MENU tab and one
-  unresolved plugin label (`#SleepControlCounter`) appear. The classic Home
-  (`startbasichome = no`) is complete. The cause is not the skin port but the
-  plugin dependencies of the tiles (Moving Pictures, MP-TVSeries, Fanart Handler,
-  InfoService).
-- Live TV, EPG and recordings are untested, because no TV service runs in the test
-  client.
+- Live TV, EPG and recordings are not tested because the test client has no
+  TV-Service.
+- The classic Home still shows the optional SleepControl overlay label when that
+  plugin is not installed/configured (`#SleepControlCounter`).
 
 ## Installation
 
-Via the Extension Manager: **File -> Install package** and pick the `.mpe1`.
-The extension list in MPE does not contain MayaHD, so there is no update path
-through that list.
+Use the Extension Manager: **File -> Install package** and select the `.mpe1`.
+MayaHD is not in the MPE extension list, so there is no update via that list.
 
 ## Origin and rights
 
 Original: MayaHD by Team Maya, published in the MediaPortal forum
 (https://forum.team-mediaportal.com/forums/maya.520/) under GPL.
-Graphics, themes and names belong to their respective authors. This port only
-changes compatibility with MediaPortal 1.39 and missing file references.
+Graphics, themes and names belong to their authors. This port only changes
+MediaPortal 1.39 compatibility and broken skin references.
