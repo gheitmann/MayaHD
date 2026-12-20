@@ -11,13 +11,13 @@ MediaPortal 1.39. Based on the last public release 1.7.0.0.
 | XML at audit | 479, 0 parse errors |
 | Images | 1,771, none over 1920 px |
 | Windows in run | Basic Home and classic Home load with functional menus, 0 type errors in log |
-| Package | `MayaHD-1.8.0.2-MP139.mpe1`, 97.4 MB, GUID `6c2951fd-0cb9-4d3d-b575-6992f429fe1c` |
+| Package | `MayaHD-1.8.0.3-MP139.mpe1`, 97.4 MB, GUID `6c2951fd-0cb9-4d3d-b575-6992f429fe1c` |
 
 ## Changes since 1.7.0.0
 
 - 1.8.0.0: missing textures from Titan, aMPed and Titanius; fontname fix; package
   rebuilt with the MpeCore-indexed file list; isolated install/uninstall check.
-- 1.8.0.2: clean-room `LegacyBasicHomePlugin.dll` (AnyCPU) and `MayaSkin.xml`
+- 1.8.0.3: clean-room `LegacyBasicHomePlugin.dll` (AnyCPU) and `MayaSkin.xml`
   config included; original BasicHome.xml restored and a plugin-driven 5-row
   carousel menu (from the config: Live TV, Series, Movies, Music, Pictures,
   Settings, Weather, Plugins) is populated by the plugin. Classic Home restored

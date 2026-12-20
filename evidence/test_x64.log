@@ -1,0 +1,8 @@
+SHOT C:\OpenCode\MayaHD\evidence\x64-MayaHD-Skin_default.png 688523 rc 0
+SKIN [2026-12-20 23:10:19,352] [Log    ] [MPMain   ] [INFO ] - Main: Skin is MayaHD using theme Skin default
+ERRORS 1 MISSING 4 LOG_LINES 1230
+ERR [2026-12-20 23:10:21,856] [Error  ] [MPMain   ] [ERROR] - Could not decrypt config string!
+MISS [2026-12-20 23:10:22,476] [Log    ] [19       ] [INFO ] - GUIWindowManager: Could not find window 9811
+MISS [2026-12-20 23:10:27,793] [Log    ] [MPMain   ] [INFO ] - GUIWindowManager: Could not find window 2012
+MISS [2026-12-20 23:10:27,833] [Log    ] [MPMain   ] [INFO ] - GUIWindowManager: Could not find window 87950
+MISS [2026-12-20 23:10:29,898] [Log    ] [MPMain   ] [INFO ] - GUIWindowManager: Could not find window 2012

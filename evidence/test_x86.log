@@ -1,0 +1,7 @@
+SHOT C:\OpenCode\MayaHD\evidence\x86-MayaHD-Skin_default.png 671018 rc 0
+SKIN [2026-12-20 23:01:06,890] [Log    ] [MPMain   ] [INFO ] - Main: Skin is MayaHD using theme Skin default
+ERRORS 3 MISSING 1 LOG_LINES 1535
+ERR [2026-12-20 23:01:20,497] [Error  ] [MPMain   ] [ERROR] - Error initializing window:MPlayer.MPlayer_GUIPlugin Die Datei "C:\OpenCode\runtime-test-x86\data\MPlayer_GUIPlugin.xml" konnte nicht gefunden 
+ERR [2026-12-20 23:01:20,512] [Error  ] [MPMain   ] [ERROR] - Could not decrypt config string!
+ERR [2026-12-20 23:01:28,237] [Log    ] [MPMain   ] [INFO ] - Maya BasicHome plugin: exception in DateTime.Parse()
+MISS [2026-12-20 23:01:28,716] [Log    ] [MPMain   ] [INFO ] - GUIWindowManager: Could not find window 87950
