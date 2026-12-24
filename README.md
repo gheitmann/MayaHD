@@ -11,7 +11,36 @@ MediaPortal 1.39. Based on the last public release 1.7.0.0.
 | XML at audit | 479, 0 parse errors |
 | Images | 1,771, none over 1920 px |
 | Windows in run | Basic Home and classic Home load with functional menus, 0 type errors in log |
-| Package | `MayaHD-1.8.0.3-MP139.mpe1`, 97.4 MB, GUID `6c2951fd-0cb9-4d3d-b575-6992f429fe1c` |
+| Package | `MayaHD-1.8.0.4-MP139.mpe1`, 105,027,572 bytes, 2,682 files, GUID `6c2951fd-0cb9-4d3d-b575-6992f429fe1c` |
+| SHA-256 | `711d0e67f6230cba9e77d09d5c99b33c491673c60b19d40dd0d6dd7d365961cd` |
+
+## Plugin layout ownership (1.8.0.4)
+
+- Ingested 374 missing plugin layout and media files from the plugin MPE1
+  packages into `tree/skin/MayaHD` (500 payload entries for MayaHD: 25
+  already present, 101 divergent existing files kept; largest sets from
+  VeraControl, ClickfinderProgramGuide, Frustration, MySports, MyFilms,
+  Trakt, MyHexxagon and MyVideoImporter).
+- Adopted the plugins' invisible compatibility stub controls into the
+  skin's own `movingpictures.xml` and `TVSeries.xml` (skin content
+  unchanged).
+- Rebuilt `MayaHD-1.8.0.4-MP139.mpe1` from the previous package manifest
+  plus the 374 new entries; 0 duplicate destinations, 131 added XML files
+  parse, 0 unresolved imports.
+- Portable client check (x64 and x86, all plugin packages installed):
+  56/56 plugin windows open, 0 skin errors. Plugin packages that still log
+  missing control ids against MayaHD's own older layouts: FritzBox
+  (`FritzManager.xml:4711`), MovingPictures (`movingpictures.xml:4,5,7,12,
+  13,19,20`), MP-TVSeries (`TVSeries.xml:526`), MPEIPlugin
+  (`myextensions2.xml:10,11`), MyEmulators (`myEmulators.xml:9`), MyFilms
+  (`MyFilms.xml:8,22,2001-2003,2080`), MyPrograms (`myprograms.xml:5,50`),
+  ShowTimes (`ShowTimesGUI.xml:34,51-53,55,56`), WorldClock
+  (`WorldClock.xml:4-6`). Those plugin packages keep their own layouts
+  until the MayaHD layouts define the controls.
+- Standalone install removes 18 baseline files no skin package provides:
+  8 MyTorrents universal media files (plugin-local), `SkinInfo.xml` /
+  `MySkinInfo.xml` (Xtreme) and the 8 `MyTorrents-MayaHD-original-screens/`
+  files replaced by 6 top-level `MP-MyTorrents_*.xml` layouts.
 
 ## Changes since 1.7.0.0
 
@@ -22,6 +51,7 @@ MediaPortal 1.39. Based on the last public release 1.7.0.0.
   carousel menu (from the config: Live TV, Series, Movies, Music, Pictures,
   Settings, Weather, Plugins) is populated by the plugin. Classic Home restored
   to the original MediaPortal menu. No static menu fallback.
+- 1.8.0.4: plugin-owned layouts and media ingested into the skin package.
 
 ## Known limits
 
