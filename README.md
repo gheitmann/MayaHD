@@ -11,8 +11,8 @@ MediaPortal 1.39. Based on the last public release 1.7.0.0.
 | XML at audit | 479, 0 parse errors |
 | Images | 1,771, none over 1920 px |
 | Windows in run | Basic Home and classic Home load with functional menus, 0 type errors in log |
-| Package | `MayaHD-1.8.0.6-MP139.mpe1`, 105,027,931 bytes, 2,682 files, GUID `6c2951fd-0cb9-4d3d-b575-6992f429fe1c` |
-| SHA-256 | `c027ae9a710016f09c7c961e2cc79e137370a6ec67de01f1ba953cf1bbb72168` |
+| Package | `MayaHD-1.8.0.7-MP139.mpe1`, 105,028,005 bytes, 2,682 files, GUID `6c2951fd-0cb9-4d3d-b575-6992f429fe1c` |
+| SHA-256 | `4cf0693c6b8b3ee099de3d1c51b032555cec99eeccfe85fd719bc36c294e5e9d` |
 
 ## Plugin layout ownership (1.8.0.4)
 
@@ -52,6 +52,12 @@ MediaPortal 1.39. Based on the last public release 1.7.0.0.
   portable clients: FritzBox window 464554871 opens on x64 and x86, 0 missing
   controls, 0 skin errors. Open conflicts now 6: MPEIPlugin, MyEmulators,
   MyFilms, MyPrograms, ShowTimes, WorldClock.
+- 1.8.0.7: `myEmulators.xml` carries the invisible MyEmulators compatibility stub
+  control 9 (`headerText`) from the plugin layout; MyEmulators no longer logs a
+  missing control id. P4 sweep after standalone install into both portable
+  clients: MyEmulators window 50910 opens on x64 and x86, 0 missing controls,
+  0 skin errors. Open conflicts now 5: MPEIPlugin, MyFilms, MyPrograms,
+  ShowTimes, WorldClock.
 - Standalone install removes 18 baseline files no skin package provides:
   8 MyTorrents universal media files (plugin-local), `SkinInfo.xml` /
   `MySkinInfo.xml` (Xtreme) and the 8 `MyTorrents-MayaHD-original-screens/`
@@ -69,6 +75,7 @@ MediaPortal 1.39. Based on the last public release 1.7.0.0.
 - 1.8.0.4: plugin-owned layouts and media ingested into the skin package.
 - 1.8.0.5: released package refreshed to install the adopted plugin compatibility stubs.
 - 1.8.0.6: `FritzManager.xml` carries the FritzBox Feed label control (4711) from the plugin layout.
+- 1.8.0.7: `myEmulators.xml` carries the invisible MyEmulators compatibility stub control 9 (`headerText`) from the plugin layout.
 
 ## Known limits
 
