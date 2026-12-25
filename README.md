@@ -11,8 +11,8 @@ MediaPortal 1.39. Based on the last public release 1.7.0.0.
 | XML at audit | 479, 0 parse errors |
 | Images | 1,771, none over 1920 px |
 | Windows in run | Basic Home and classic Home load with functional menus, 0 type errors in log |
-| Package | `MayaHD-1.8.0.4-MP139.mpe1`, 105,027,572 bytes, 2,682 files, GUID `6c2951fd-0cb9-4d3d-b575-6992f429fe1c` |
-| SHA-256 | `711d0e67f6230cba9e77d09d5c99b33c491673c60b19d40dd0d6dd7d365961cd` |
+| Package | `MayaHD-1.8.0.5-MP139.mpe1`, 105,027,852 bytes, 2,682 files, GUID `6c2951fd-0cb9-4d3d-b575-6992f429fe1c` |
+| SHA-256 | `c7b69c5b5b9f16b966838e30fbd1b011383976a83d8818e398f1e95d8188bd53` |
 
 ## Plugin layout ownership (1.8.0.4)
 
@@ -37,6 +37,15 @@ MediaPortal 1.39. Based on the last public release 1.7.0.0.
   ShowTimes (`ShowTimesGUI.xml:34,51-53,55,56`), WorldClock
   (`WorldClock.xml:4-6`). Those plugin packages keep their own layouts
   until the MayaHD layouts define the controls.
+- 1.8.0.5: the released package now installs the adopted compatibility stub
+  layouts for `movingpictures.xml` and `TVSeries.xml` (1.8.0.4 still carried
+  the pre-stub members); MovingPictures and MP-TVSeries no longer log missing
+  control ids. P4 x64: 53/56 plugin windows open (same three pre-existing sweep
+  failures MultiShortcut, MyMenu, Xtreme), 0 skin errors. Open conflicts now 7:
+  FritzBox (`FritzManager.xml:4711`), MPEIPlugin (`myextensions2.xml:10,11`),
+  MyEmulators (`myEmulators.xml:9`), MyFilms (`MyFilms.xml:8,22,2001-2003,2080`),
+  MyPrograms (`myprograms.xml:5,50`), ShowTimes
+  (`ShowTimesGUI.xml:34,51-53,55,56`), WorldClock (`WorldClock.xml:4-6`).
 - Standalone install removes 18 baseline files no skin package provides:
   8 MyTorrents universal media files (plugin-local), `SkinInfo.xml` /
   `MySkinInfo.xml` (Xtreme) and the 8 `MyTorrents-MayaHD-original-screens/`
@@ -52,6 +61,7 @@ MediaPortal 1.39. Based on the last public release 1.7.0.0.
   Settings, Weather, Plugins) is populated by the plugin. Classic Home restored
   to the original MediaPortal menu. No static menu fallback.
 - 1.8.0.4: plugin-owned layouts and media ingested into the skin package.
+- 1.8.0.5: released package refreshed to install the adopted plugin compatibility stubs.
 
 ## Known limits
 
