@@ -98,3 +98,9 @@ Original: MayaHD by Team Maya, published in the MediaPortal forum
 (https://forum.team-mediaportal.com/forums/maya.520/) under GPL.
 Graphics, themes and names belong to their authors. This port only changes
 MediaPortal 1.39 compatibility and broken skin references.
+
+## ShowTimes layout (1.8.1.0)
+
+The skin now owns the ShowTimes layout: `tree/skin/MayaHD/ShowTimesGUI.xml` carries the per-skin layout ShowTimes 1.5.19 shipped, moved into the skin package. The older skin layout lacked the controls the plugin binds (listcontrol 50, headerLabel 51, detailsText 52, statusLabel 53, posterImage 55, fanartImage 56). ShowTimes 1.5.20 no longer ships skin files.
+
+Package 1.8.1.0 rebuilt with the new layout (same payload file set). P4 sweep after standalone install into both portable clients: ShowTimes window 7111992 opens on x64 and x86, 0 missing controls, 0 log errors, 0 skin errors (logs/sweep-showtimes-fix-x64.log, logs/sweep-showtimes-fix-x86.log).
