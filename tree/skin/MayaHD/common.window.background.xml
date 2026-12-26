@@ -5,7 +5,7 @@
     <control>
       <description>BG</description>
       <type>image</type>
-      <id>1</id>
+      <id>8888</id>
       <posX>0</posX>
       <posY>0</posY>
       <width>1920</width>
@@ -17,7 +17,7 @@
     <control>
       <description>Alternate BG</description>
       <type>image</type>
-      <id>1</id>
+      <id>8888</id>
       <width>1920</width>
       <height>1080</height>
       <texture>background_thumbs.png</texture>
@@ -27,7 +27,7 @@
     <control>
       <description>Alternate BG</description>
       <type>image</type>
-      <id>1</id>
+      <id>8888</id>
       <width>1920</width>
       <height>1080</height>
       <texture>background_filmstrip.png</texture>
@@ -37,7 +37,7 @@
     <control>
       <description>Fanart Background</description>
       <type>image</type>
-      <id>1</id>
+      <id>8888</id>
       <posX>0</posX>
       <posY>0</posY>
       <width>1920</width>
@@ -49,7 +49,7 @@
     <control>
       <description>Fanart Overlay</description>
       <type>image</type>
-      <id>1</id>
+      <id>8888</id>
       <posX>0</posX>
       <posY>0</posY>
       <width>1920</width>
@@ -61,7 +61,7 @@
     <control>
       <description>Fanart Overlay</description>
       <type>image</type>
-      <id>1</id>
+      <id>8888</id>
       <posX>0</posX>
       <posY>0</posY>
       <width>1920</width>

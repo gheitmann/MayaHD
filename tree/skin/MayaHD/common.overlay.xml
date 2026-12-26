@@ -35,7 +35,7 @@
     <control>
       <description>fade background</description>
       <type>image</type>
-      <id>1</id>
+      <id>8888</id>
       <posX>0</posX>
       <posY>652</posY>
       <width>737</width>
@@ -48,7 +48,7 @@
     <control>
       <description>video rectangle</description>
       <type>image</type>
-      <id>1</id>
+      <id>8888</id>
       <posX>137</posX>
       <posY>742</posY>
       <width>470</width>
@@ -124,7 +124,7 @@
     <control>
       <description>album logo</description>
       <type>image</type>
-      <id>1</id>
+      <id>8888</id>
       <posX>87</posX>
       <posY>898</posY>
       <width>115</width>
@@ -140,7 +140,7 @@
     <control>
       <description>no album logo</description>
       <type>image</type>
-      <id>1</id>
+      <id>8888</id>
       <posX>87</posX>
       <posY>898</posY>
       <width>115</width>
@@ -155,7 +155,7 @@
 	
     <control>
       <type>image</type>
-      <id>1</id>
+      <id>8888</id>
       <posX>29</posX>
       <posY>840</posY>
       <width>590</width>
@@ -232,7 +232,7 @@
     <control>
       <description>play logo</description>
       <type>image</type>
-      <id>1</id>
+      <id>8888</id>
       <posX>224</posX>
       <posY>957</posY>
       <width>21</width>
@@ -246,7 +246,7 @@
     <control>
       <description>pause logo</description>
       <type>image</type>
-      <id>1</id>
+      <id>8888</id>
       <posX>224</posX>
       <posY>954</posY>
       <width>21</width>
@@ -261,7 +261,7 @@
 	<control>
 		<description>progress bar bg</description>
 		<type>image</type>
-		<id>1</id>
+		<id>8888</id>
 		<posX>156</posX>
 		<posY>672</posY>
 		<width>217</width>
@@ -323,7 +323,7 @@
 	<control>
 		<description>Pause logo</description>
 		<type>image</type>
-		<id>1</id>
+		<id>8888</id>
 		<posX>240</posX>
 		<posY>685</posY>
 		<width>48</width>
@@ -339,7 +339,7 @@
     <control>
       <description>radio logo</description>
       <type>image</type>
-      <id>1</id>
+      <id>8888</id>
       <posX>87</posX>
       <posY>898</posY>
       <width>115</width>
@@ -355,7 +355,7 @@
     <control>
       <description>no radio logo</description>
       <type>image</type>
-      <id>1</id>
+      <id>8888</id>
       <posX>87</posX>
       <posY>898</posY>
       <width>115</width>
@@ -370,7 +370,7 @@
 	
     <control>
       <type>image</type>
-      <id>1</id>
+      <id>8888</id>
       <posX>29</posX>
       <posY>840</posY>
       <width>590</width>
@@ -433,7 +433,7 @@
     <control>
       <description>play logo</description>
       <type>image</type>
-      <id>1</id>
+      <id>8888</id>
       <posX>224</posX>
       <posY>957</posY>
       <width>21</width>
