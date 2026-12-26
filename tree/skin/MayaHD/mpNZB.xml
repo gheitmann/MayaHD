@@ -52,7 +52,7 @@
     </control> -->
 	
     <control>
-      <id>1</id>
+      <id>9000</id>
       <description>listcontrol background</description>
       <type>image</type>
       <posX>736</posX>
@@ -65,7 +65,7 @@
     </control>
 	
     <control>
-      <id>1</id>
+      <id>9001</id>
       <description>listcontrol background info</description>
       <type>image</type>
       <posX>736</posX>
@@ -106,7 +106,7 @@
         <animation effect="fade" time="200" reversible="false">Hidden</animation>
         <animation effect="zoom" start="100,100" end="200,200" center="683,384" time="200" reversible="false">Hidden</animation>
         <control>
-          <id>1</id>
+          <id>9002</id>
           <type>image</type>
           <posX>720</posX>
           <posY>90</posY>
@@ -485,7 +485,7 @@
     </control>
 	
     <control>
-      <id>1</id>
+      <id>9003</id>
       <type>image</type>
       <posX>0</posX>
       <posY>440</posY>
