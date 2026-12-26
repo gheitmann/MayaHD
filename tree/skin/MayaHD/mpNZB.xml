@@ -11,7 +11,7 @@
     <import>common.time.xml</import>
 	
     <control>
-      <id>1</id>
+      <id>8900</id>
       <type>label</type>
       <description>Header label</description>
       <posX>185</posX>
@@ -25,7 +25,7 @@
     </control>
 
     <control>
-      <id>1</id>
+      <id>8901</id>
       <description>Selected item Label</description>
       <type>fadelabel</type>
       <posX>778</posX>
@@ -118,7 +118,7 @@
         <control>
           <description>Heading text label</description>
           <type>label</type>
-          <id>1</id>
+          <id>8902</id>
           <posX>796</posX>
           <posY>154</posY>
           <label>924</label>

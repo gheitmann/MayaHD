@@ -73,7 +73,7 @@
     <control>
       <description>play time label</description>
       <type>label</type>
-      <id>1</id>
+      <id>8888</id>
       <posX>-2000</posX>
       <!-- 390 -->
       <posY>1026</posY>
@@ -90,7 +90,7 @@
     <control>
       <description>scrolling info label</description>
       <type>fadelabel</type>
-      <id>1</id>
+      <id>8888</id>
       <width>295</width>
       <height>52</height>
       <posX>-2000</posX>
@@ -107,7 +107,7 @@
     <control>
       <description>scrolling info label</description>
       <type>fadelabel</type>
-      <id>1</id>
+      <id>8888</id>
       <width>295</width>
       <height>52</height>
       <posX>-2000</posX>
@@ -171,7 +171,7 @@
     <control>
       <type>fadelabel</type>
       <description>title label</description>
-      <id>1</id>
+      <id>8888</id>
       <posX>255</posX>
       <posY>950</posY>
       <width>295</width>
@@ -185,7 +185,7 @@
     <control>
       <type>fadelabel</type>
       <description>artist label</description>
-      <id>1</id>
+      <id>8888</id>
       <posX>224</posX>
       <posY>982</posY>
       <width>323</width>
@@ -199,7 +199,7 @@
     <control>
       <description>nowplaying label</description>
       <type>label</type>
-      <id>1</id>
+      <id>8888</id>
       <posX>224</posX>
       <posY>894</posY>
       <width>337</width>
@@ -215,7 +215,7 @@
     <control>
       <description>nowplaying text</description>
       <type>label</type>
-      <id>1</id>
+      <id>8888</id>
       <posX>548</posX>
       <posY>894</posY>
       <width>196</width>
@@ -275,7 +275,7 @@
 	<control>
 		<description>progress bar</description>
 		<type>progress</type>
-		<id>1</id>
+		<id>8888</id>
 		<posX>144</posX>
 		<posY>671</posY>
 		<width>242</width>
@@ -293,7 +293,7 @@
 	<control>
 		<type>label</type>
 		<description>track duration label start</description>
-		<id>1</id>
+		<id>8888</id>
 		<posX>154</posX>
 		<posY>682</posY>
 		<width>390</width>
@@ -308,7 +308,7 @@
 	<control>
 		<type>label</type>
 		<description>track duration label end</description>
-		<id>1</id>
+		<id>8888</id>
 		<posX>374</posX>
 		<posY>682</posY>
 		<width>390</width>
@@ -386,7 +386,7 @@
     <control>
       <description>nowplaying text</description>
       <type>label</type>
-      <id>1</id>
+      <id>8888</id>
       <posX>224</posX>
       <posY>894</posY>
       <width>238</width>
@@ -402,7 +402,7 @@
     <control>
       <description>nowplaying time</description>
       <type>label</type>
-      <id>1</id>
+      <id>8888</id>
       <posX>470</posX>
       <posY>894</posY>
       <width>91</width>
@@ -419,7 +419,7 @@
     <control>
       <description>Current Channel</description>
       <type>fadelabel</type>
-      <id>1</id>
+      <id>8888</id>
       <width>295</width>
       <posX>255</posX>
       <posY>947</posY>
