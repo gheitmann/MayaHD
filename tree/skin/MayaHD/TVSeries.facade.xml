@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <window>
   <controls>
 	
@@ -22,7 +22,7 @@
           <subtype>album</subtype>
           <id>50</id>
           <onleft>2</onleft>
-          <onright>50</onright>
+          <onright>2</onright>
         </control>
 
         <control>
@@ -32,7 +32,7 @@
           <posX>735</posX>
           <posY>262</posY>
           <onleft>2</onleft>
-          <onright>50</onright>
+          <onright>2</onright>
           <scrollOffset>1</scrollOffset>
           <height>644</height>
           <width>505</width>
@@ -123,7 +123,7 @@
 			<onup>2</onup>
 			<ondown>2</ondown>
 			<onleft>50</onleft>
-			<onright>50</onright>
+			<onright>2</onright>
 			<thumbWidth>320</thumbWidth>
 			<thumbHeight>450</thumbHeight>
 			<thumbPosX>0</thumbPosX>
@@ -162,7 +162,7 @@
           <onup>2</onup>
           <ondown>50</ondown>
           <onleft>50</onleft>
-          <onright>50</onright>
+          <onright>2</onright>
           <posX>0</posX>
           <posY>440</posY>
 					<width>1920</width>
