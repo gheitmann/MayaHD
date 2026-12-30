@@ -35,7 +35,7 @@
     <control>
       <description>fade background</description>
       <type>image</type>
-      <id>8888</id>
+      <id>0</id>
       <posX>0</posX>
       <posY>652</posY>
       <width>737</width>
@@ -48,7 +48,7 @@
     <control>
       <description>video rectangle</description>
       <type>image</type>
-      <id>8888</id>
+      <id>0</id>
       <posX>137</posX>
       <posY>742</posY>
       <width>470</width>
@@ -73,7 +73,7 @@
     <control>
       <description>play time label</description>
       <type>label</type>
-      <id>8888</id>
+      <id>0</id>
       <posX>-2000</posX>
       <!-- 390 -->
       <posY>1026</posY>
@@ -90,7 +90,7 @@
     <control>
       <description>scrolling info label</description>
       <type>fadelabel</type>
-      <id>8888</id>
+      <id>0</id>
       <width>295</width>
       <height>52</height>
       <posX>-2000</posX>
@@ -107,7 +107,7 @@
     <control>
       <description>scrolling info label</description>
       <type>fadelabel</type>
-      <id>8888</id>
+      <id>0</id>
       <width>295</width>
       <height>52</height>
       <posX>-2000</posX>
@@ -124,7 +124,7 @@
     <control>
       <description>album logo</description>
       <type>image</type>
-      <id>8888</id>
+      <id>0</id>
       <posX>87</posX>
       <posY>898</posY>
       <width>115</width>
@@ -140,7 +140,7 @@
     <control>
       <description>no album logo</description>
       <type>image</type>
-      <id>8888</id>
+      <id>0</id>
       <posX>87</posX>
       <posY>898</posY>
       <width>115</width>
@@ -155,7 +155,7 @@
 	
     <control>
       <type>image</type>
-      <id>8888</id>
+      <id>0</id>
       <posX>29</posX>
       <posY>840</posY>
       <width>590</width>
@@ -171,7 +171,7 @@
     <control>
       <type>fadelabel</type>
       <description>title label</description>
-      <id>8888</id>
+      <id>0</id>
       <posX>255</posX>
       <posY>950</posY>
       <width>295</width>
@@ -185,7 +185,7 @@
     <control>
       <type>fadelabel</type>
       <description>artist label</description>
-      <id>8888</id>
+      <id>0</id>
       <posX>224</posX>
       <posY>982</posY>
       <width>323</width>
@@ -199,7 +199,7 @@
     <control>
       <description>nowplaying label</description>
       <type>label</type>
-      <id>8888</id>
+      <id>0</id>
       <posX>224</posX>
       <posY>894</posY>
       <width>337</width>
@@ -215,7 +215,7 @@
     <control>
       <description>nowplaying text</description>
       <type>label</type>
-      <id>8888</id>
+      <id>0</id>
       <posX>548</posX>
       <posY>894</posY>
       <width>196</width>
@@ -232,7 +232,7 @@
     <control>
       <description>play logo</description>
       <type>image</type>
-      <id>8888</id>
+      <id>0</id>
       <posX>224</posX>
       <posY>957</posY>
       <width>21</width>
@@ -246,7 +246,7 @@
     <control>
       <description>pause logo</description>
       <type>image</type>
-      <id>8888</id>
+      <id>0</id>
       <posX>224</posX>
       <posY>954</posY>
       <width>21</width>
@@ -261,7 +261,7 @@
 	<control>
 		<description>progress bar bg</description>
 		<type>image</type>
-		<id>8888</id>
+		<id>0</id>
 		<posX>156</posX>
 		<posY>672</posY>
 		<width>217</width>
@@ -293,7 +293,7 @@
 	<control>
 		<type>label</type>
 		<description>track duration label start</description>
-		<id>8888</id>
+		<id>0</id>
 		<posX>154</posX>
 		<posY>682</posY>
 		<width>390</width>
@@ -308,7 +308,7 @@
 	<control>
 		<type>label</type>
 		<description>track duration label end</description>
-		<id>8888</id>
+		<id>0</id>
 		<posX>374</posX>
 		<posY>682</posY>
 		<width>390</width>
@@ -323,7 +323,7 @@
 	<control>
 		<description>Pause logo</description>
 		<type>image</type>
-		<id>8888</id>
+		<id>0</id>
 		<posX>240</posX>
 		<posY>685</posY>
 		<width>48</width>
@@ -339,7 +339,7 @@
     <control>
       <description>radio logo</description>
       <type>image</type>
-      <id>8888</id>
+      <id>0</id>
       <posX>87</posX>
       <posY>898</posY>
       <width>115</width>
@@ -355,7 +355,7 @@
     <control>
       <description>no radio logo</description>
       <type>image</type>
-      <id>8888</id>
+      <id>0</id>
       <posX>87</posX>
       <posY>898</posY>
       <width>115</width>
@@ -370,7 +370,7 @@
 	
     <control>
       <type>image</type>
-      <id>8888</id>
+      <id>0</id>
       <posX>29</posX>
       <posY>840</posY>
       <width>590</width>
@@ -386,7 +386,7 @@
     <control>
       <description>nowplaying text</description>
       <type>label</type>
-      <id>8888</id>
+      <id>0</id>
       <posX>224</posX>
       <posY>894</posY>
       <width>238</width>
@@ -402,7 +402,7 @@
     <control>
       <description>nowplaying time</description>
       <type>label</type>
-      <id>8888</id>
+      <id>0</id>
       <posX>470</posX>
       <posY>894</posY>
       <width>91</width>
@@ -419,7 +419,7 @@
     <control>
       <description>Current Channel</description>
       <type>fadelabel</type>
-      <id>8888</id>
+      <id>0</id>
       <width>295</width>
       <posX>255</posX>
       <posY>947</posY>
@@ -433,7 +433,7 @@
     <control>
       <description>play logo</description>
       <type>image</type>
-      <id>8888</id>
+      <id>0</id>
       <posX>224</posX>
       <posY>957</posY>
       <width>21</width>
