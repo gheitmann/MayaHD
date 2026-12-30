@@ -5,6 +5,8 @@ MediaPortal 1.39. Based on the last public release 1.7.0.0.
 
 ## Status
 
+Latest package: `MayaHD-1.8.2.3-MP139.mpe1` (105,032,410 bytes); rebuilds `LegacyBasicHomePlugin.dll` with `SetBlank("#subitem1")` on submenu exit so stale submenu labels and arrows are cleared.
+
 | Item | Value |
 |---|---|
 | Skin files | 2,306 (including media) |
