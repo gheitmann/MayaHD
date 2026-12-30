@@ -13,7 +13,7 @@ Latest package: `MayaHD-1.8.2.3-MP139.mpe1` (105,032,410 bytes); rebuilds `Legac
 | XML at audit | 479, 0 parse errors |
 | Images | 1,771, none over 1920 px |
 | Windows in run | Basic Home and classic Home load with functional menus, 0 type errors in log |
-| Package | `MayaHD-1.8.0.9-MP139.mpe1`, 105,028,128 bytes, 2,682 files, GUID `6c2951fd-0cb9-4d3d-b575-6992f429fe1c` |
+| Package | `MayaHD-1.8.2.3-MP139.mpe1`, 105,028,128 bytes, 2,682 files, GUID `6c2951fd-0cb9-4d3d-b575-6992f429fe1c` |
 | SHA-256 | `758fb48ba057c14bcebefa4a830c3cdb7621cc0fc3002eaaa74af0663d2e5ce9` |
 
 ## Plugin layout ownership (1.8.0.4)
@@ -54,7 +54,7 @@ Latest package: `MayaHD-1.8.2.3-MP139.mpe1` (105,032,410 bytes); rebuilds `Legac
   portable clients: FritzBox window 464554871 opens on x64 and x86, 0 missing
   controls, 0 skin errors. Open conflicts now 6: MPEIPlugin, MyEmulators,
   MyFilms, MyPrograms, ShowTimes, WorldClock.
-- 1.8.0.9: MPEIPlugin compatibility stub controls added to the Extensions layouts where the skin's older layout lacked the bound control ids (myextensions2.xml 9/10/11, myextensions2settings.xml 3, myextensions2info.xml 9); P4 sweep after standalone install into both portable clients: MPEIPlugin window 801 opens on all 21 complete skins x64 and x86 with 0 missing controls, 0 skin errors.
+- 1.8.2.3: MPEIPlugin compatibility stub controls added to the Extensions layouts where the skin's older layout lacked the bound control ids (myextensions2.xml 9/10/11, myextensions2settings.xml 3, myextensions2info.xml 9); P4 sweep after standalone install into both portable clients: MPEIPlugin window 801 opens on all 21 complete skins x64 and x86 with 0 missing controls, 0 skin errors.
 - 1.8.0.8: `myprograms.xml` adapted to the 1.39 MyPrograms layout contract: View-As is a menubutton (control 2), Switch View moves to the views menubutton (control 5), Refresh becomes control 4, the window imports the skin's own `common.facade.pictures.xml` facade (control 50, the window had no facade) and carries the invisible sort button stub (control 3). MyPrograms no longer logs missing control ids, button type conversion errors or the page load exception for MayaHD. P4 sweep after standalone install into both portable clients: MyPrograms window 3 opens on x64 and x86, 0 missing controls, 0 log errors, 0 skin errors.
 - 1.8.0.7: `myEmulators.xml` carries the invisible MyEmulators compatibility stub
   control 9 (`headerText`) from the plugin layout; MyEmulators no longer logs a
