@@ -1049,7 +1049,7 @@
     <control>
       <description>Weather image</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>850</posX>
       <posY>914</posY>
       <height>126</height>
@@ -1090,7 +1090,7 @@
     <control>
       <description>Weather image</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>850</posX>
       <posY>914</posY>
       <height>126</height>
@@ -1131,7 +1131,7 @@
     <control>
       <description>RSS background</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>0</posX>
       <posY>1038</posY>
       <width>1920</width>
@@ -1145,7 +1145,7 @@
     <control>
       <description>RSS image</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>3</posX>
       <posY>1040</posY>
       <width>42</width>
@@ -1159,7 +1159,7 @@
     <control>
       <description>RSS items</description>
       <type>fadelabel</type>
-      <id>1</id>
+      <id>0</id>
       <posX>65</posX>
       <posY>1045</posY>
       <width>1830</width>
@@ -1175,7 +1175,7 @@
 	<control>
       <animation effect="slide" start="-60,0" end="0,0" tween="quadratic" easing="in" time="400" delay="600">WindowOpen</animation>
       <animation effect="slide" start="0,0" end="-60,0" tween="quadratic" easing="in" time="400" delay="100">WindowClose</animation>
-	  <id>1</id>
+	  <id>0</id>
 	  <type>image</type>
 	  <posX>0</posX>
 	  <posY>440</posY>

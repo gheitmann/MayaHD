@@ -230,7 +230,7 @@
 
       <height>56</height>
 
-      <texture>icon_music.png</texture>
+      
 
       <visible>control.isvisible(50)</visible>
 
@@ -290,7 +290,7 @@
 
       <width>855</width>
 
-      <font>TitanLight22</font>  
+      <font>font22</font>  
 
       <textcolor>ffffff</textcolor>
 
@@ -490,7 +490,7 @@
 
       <width>640</width>
 
-      <font>fontB11</font>
+      <font>font11</font>
 
       <textcolor>ffffffff</textcolor>
 
@@ -520,7 +520,7 @@
 
       <width>430</width>
 
-      <font>fontB11</font>
+      <font>font11</font>
 
       <align>left</align>
 
@@ -548,7 +548,7 @@
 
       <width>430</width>
 
-      <font>fontB11</font>
+      <font>font11</font>
 
       <align>left</align>
 
@@ -576,7 +576,7 @@
 
       <width>410</width>
 
-      <font>fontB11</font>
+      <font>font11</font>
 
       <align>left</align>
 
@@ -604,7 +604,7 @@
 
       <width>410</width>
 
-      <font>fontB11</font>
+      <font>font11</font>
 
       <align>right</align>
 
@@ -1150,7 +1150,7 @@
 
       <posY>1000</posY>
 
-      <font>TitanLight11</font>
+      <font>font11</font>
 
       <textcolor>000000</textcolor>
 
@@ -1178,7 +1178,7 @@
 
       <posY>1000</posY>
 
-      <font>TitanLight11</font>
+      <font>font11</font>
 
       <textcolor>000000</textcolor>
 
@@ -2122,7 +2122,7 @@
 
                 <label>#(L(171)) #mvCentral.ArtistName</label>
 
-                <font>fontB11</font>
+                <font>font11</font>
 
                 <align>left</align>
 

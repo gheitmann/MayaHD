@@ -25,7 +25,7 @@
     </control>
 	
     <control>
-      <id>1</id>
+      <id>0</id>
       <description>listcontrol background</description>
       <type>image</type>
       <visible>!facadeview.filmstrip + !facadeview.smallicons + !facadeview.largeicons</visible>
@@ -39,7 +39,7 @@
     </control>
 	
     <control>
-      <id>1</id>
+      <id>0</id>
       <description>listcontrol background info</description>
       <type>image</type>
       <visible>!facadeview.filmstrip + !facadeview.smallicons + !facadeview.largeicons</visible>
@@ -94,7 +94,7 @@
 		<control>
 			<description>Menu label</description>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>128</posX>
 			<posY>114</posY>
 			<label>924</label>
@@ -267,7 +267,7 @@
     </control>
 	
     <control>
-      <id>1</id>
+      <id>0</id>
       <type>image</type>
       <visible>Control.HasFocus(50)</visible>
       <posX>0</posX>
@@ -278,7 +278,7 @@
     </control>
 	
     <control>
-      <id>1</id>
+      <id>0</id>
       <description>no preview logo</description>
       <type>image</type>
       <visible>facadeview.list +Control.IsVisible(50)</visible>

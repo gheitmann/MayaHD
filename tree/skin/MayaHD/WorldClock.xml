@@ -43,7 +43,7 @@
     <control>
       <description>Background Frame</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>688</posX>
       <posY>126</posY>
       <width>421</width>
@@ -162,7 +162,7 @@
     <control>
       <description>Background Frame</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>224</posX>
       <posY>576</posY>
       <width>323</width>
@@ -251,7 +251,7 @@
     <control>
       <description>Background Frame</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>737</posX>
       <posY>576</posY>
       <width>323</width>
@@ -340,7 +340,7 @@
     <control>
       <description>Background Frame</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1250</posX>
       <posY>576</posY>
       <width>323</width>
@@ -426,7 +426,7 @@
     <control>
       <description>Background Frame</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>224</posX>
       <posY>1125</posY>
       <width>323</width>
@@ -507,7 +507,7 @@
     <control>
       <description>Background Frame</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>737</posX>
       <posY>1125</posY>
       <width>323</width>
@@ -588,7 +588,7 @@
     <control>
       <description>Background Frame</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1250</posX>
       <posY>1125</posY>
       <width>323</width>

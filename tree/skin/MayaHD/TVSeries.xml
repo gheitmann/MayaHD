@@ -27,7 +27,7 @@
     <control>
       <description>BG Filmstrip</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <width>1920</width>
       <height>1080</height>
       <texture>background_filmstrip.png</texture>
@@ -61,7 +61,7 @@
     <control>
       <description>Fanart Overlay</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>0</posX>
       <posY>0</posY>
       <width>1920</width>
@@ -75,7 +75,7 @@
       <type>image</type>
       <animation effect="fade" time="100">WindowOpen</animation>
       <animation effect="fade" time="100">WindowClose</animation>
-      <id>1</id>
+      <id>0</id>
       <posX>736</posX>
       <posY>215</posY>
       <width>504</width>
@@ -89,7 +89,7 @@
       <type>image</type>
       <animation effect="fade" time="100">WindowOpen</animation>
       <animation effect="fade" time="100">WindowClose</animation>
-      <id>1</id>
+      <id>0</id>
       <posX>736</posX>
       <posY>953</posY>
       <width>504</width>
@@ -103,7 +103,7 @@
       <type>image</type>
       <animation effect="fade" time="100">WindowOpen</animation>
       <animation effect="fade" time="100">WindowClose</animation>	  
-      <id>1</id>
+      <id>0</id>
       <posX>736</posX>
       <posY>215</posY>
       <width>1019</width>
@@ -117,7 +117,7 @@
       <type>image</type>
       <animation effect="fade" time="100">WindowOpen</animation>
       <animation effect="fade" time="100">WindowClose</animation>	  
-      <id>1</id>
+      <id>0</id>
       <posX>736</posX>
       <posY>953</posY>
       <width>1019</width>
@@ -129,7 +129,7 @@
     <import>common.time.xml</import>
 	
     <control>
-      <id>1</id>
+      <id>0</id>
       <type>label</type>
       <description>Header label</description>
       <posX>185</posX>
@@ -307,7 +307,7 @@
       <animation effect="fade" time="100">WindowOpen</animation>
       <animation effect="fade" time="100">WindowClose</animation>
       <description>Season image ( season image background )</description>
-      <id>46</id>
+      <id>0</id>
       <posX>186</posX>
       <posY>292</posY>
       <width>373</width>
@@ -379,7 +379,7 @@
     <control>
       <description>Thumb/Cover background</description>
       <type>image</type>
-      <id>67</id>
+      <id>0</id>
       <posX>30</posX>
       <posY>126</posY>
       <width>562</width>
@@ -390,7 +390,7 @@
     <control>
       <type>image</type>
       <description>Series Banner ( series banner background )</description>
-      <id>46</id>
+      <id>0</id>
       <posX>46</posX>
       <posY>133</posY>
       <width>527</width>
@@ -453,7 +453,7 @@
       <animation effect="fade" time="100">WindowOpen</animation>
       <animation effect="fade" time="100">WindowClose</animation>
       <description>Title (Wide Banners)</description>
-      <id>640</id>
+      <id>0</id>
       <posX>780</posX>
       <posY>169</posY>
       <width>931</width>
@@ -485,7 +485,7 @@
       <animation effect="fade" time="100">WindowOpen</animation>
       <animation effect="fade" time="100">WindowClose</animation>
       <description>Title (Filmstrip)</description>
-      <id>640</id>
+      <id>0</id>
       <posX>468</posX>
       <posY>169</posY>
       <width>983</width>
@@ -519,7 +519,7 @@
       <animation effect="fade" time="100">WindowOpen</animation>
       <animation effect="fade" time="100">WindowClose</animation>
       <description>Logos</description>
-      <id>66</id>
+      <id>0</id>
       <posX>1300</posX>
       <posY>966</posY>
 			<width>900</width>
@@ -536,7 +536,7 @@
       <animation effect="fade" time="100">WindowOpen</animation>
       <animation effect="fade" time="100">WindowClose</animation>
       <description>thumb Logos ( in textlist group)</description>
-      <id>66</id>
+      <id>0</id>
       <posX>1300</posX>
       <posY>966</posY>
 			<width>900</width>
@@ -598,7 +598,7 @@
       <type>image</type>
       <animation effect="fade" time="100">WindowOpen</animation>
       <animation effect="fade" time="100">WindowClose</animation>
-      <id>1</id>
+      <id>0</id>
       <posX>780</posX>
       <posY>412</posY>
       <width>312</width>
@@ -682,7 +682,7 @@
       <type>image</type>
       <animation effect="fade" time="100">WindowOpen</animation>
       <animation effect="fade" time="100">WindowClose</animation>
-      <id>1</id>
+      <id>0</id>
       <posX>808</posX>
       <posY>262</posY>
       <width>309</width>
@@ -758,7 +758,7 @@
       <type>image</type>
       <animation effect="fade" time="100">WindowOpen</animation>
       <animation effect="fade" time="100">WindowClose</animation>
-      <id>1</id>
+      <id>0</id>
       <posX>1298</posX>
       <posY>433</posY>
       <width>312</width>
@@ -957,7 +957,7 @@
       <description>Title (Episode View)</description>
       <animation effect="fade" time="100">WindowOpen</animation>
       <animation effect="fade" time="100">WindowClose</animation>
-      <id>640</id>
+      <id>0</id>
       <posX>780</posX>
       <posY>169</posY>
       <width>983</width>
@@ -1012,7 +1012,7 @@
       <type>image</type>
       <animation effect="fade" time="100">WindowOpen</animation>
       <animation effect="fade" time="100">WindowClose</animation>
-      <id>1</id>
+      <id>0</id>
       <posX>1298</posX>
       <posY>433</posY>
       <width>312</width>
@@ -1062,7 +1062,7 @@
     <control>
       <animation effect="slide" start="-60,0" end="0,0" tween="quadratic" easing="in" time="400" delay="600">WindowOpen</animation>
       <animation effect="slide" start="0,0" end="-60,0" tween="quadratic" easing="in" time="400" delay="100">WindowClose</animation>
-      <id>1</id>
+      <id>0</id>
       <type>image</type>
       <posX>0</posX>
       <posY>440</posY>
@@ -1073,7 +1073,7 @@
     <control>
       <animation effect="slide" start="0,-60" end="0,0" tween="quadratic" easing="in" time="400" delay="600">WindowOpen</animation>
       <animation effect="slide" start="0,0" end="0,-60" tween="quadratic" easing="in" time="400" delay="100">WindowClose</animation>
-      <id>1</id>
+      <id>0</id>
       <type>image</type>
       <posX>858</posX>
       <posY>0</posY>

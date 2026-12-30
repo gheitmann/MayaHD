@@ -42,7 +42,7 @@
 
       <height>790</height>
 
-      <texture>panel_list_music.png</texture>
+      texturepanel_list.pngpanel_list_music.png
 
       <animation effect="fade" time="250">WindowOpen</animation>
 
@@ -64,7 +64,7 @@
 
       <height>56</height>
 
-      <texture>icon_music.png</texture>
+      
 
       <animation effect="fade" time="250">WindowOpen</animation>
 
@@ -118,7 +118,7 @@
 
       <width>855</width>
 
-      <font>fontB20</font>
+      <font>AvalonLight20</font>
 
       <textcolor>ffffff</textcolor>
 
@@ -172,7 +172,7 @@
 
       <width>600</width>
 
-      <font>fontB20</font>
+      <font>AvalonLight20</font>
 
       <align>left</align>
 

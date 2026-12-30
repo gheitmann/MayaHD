@@ -59,7 +59,7 @@ multiple view modes.
     <control>
       <description>BG</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <width>1920</width>
       <height>1080</height>
       <texture>background_filmstrip.png</texture>
@@ -93,7 +93,7 @@ multiple view modes.
     <control>
       <description>Fanart Overlay</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>0</posX>
       <posY>0</posY>
       <width>1920</width>
@@ -107,7 +107,7 @@ multiple view modes.
       <animation effect="fade" time="100">WindowClose</animation>
       <description>listcontrol background</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>736</posX>
       <posY>215</posY>
       <width>504</width>
@@ -121,7 +121,7 @@ multiple view modes.
       <animation effect="fade" time="100">WindowClose</animation>
       <description>listcontrol background info</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>736</posX>
       <posY>953</posY>
       <width>504</width>
@@ -133,7 +133,7 @@ multiple view modes.
     <import>common.time.xml</import>
 
     <control>
-      <id>1</id>
+      <id>0</id>
       <type>label</type>
       <description>Header label</description>
       <posX>185</posX>
@@ -151,7 +151,7 @@ multiple view modes.
     <control>
       <description>Selected item Label</description>
       <type>fadelabel</type>
-      <id>1</id>
+      <id>0</id>
       <posX>778</posX>
       <posY>169</posY>
       <width>983</width>
@@ -195,7 +195,7 @@ multiple view modes.
       <animation effect="fade" time="100">WindowClose</animation>
       <description>Cover Art overlay</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>122</posX>
       <posY>226</posY>
       <width>501</width>
@@ -433,7 +433,7 @@ multiple view modes.
     <control>
       <description>Selected item Label</description>
       <type>fadelabel</type>
-      <id>1</id>
+      <id>0</id>
       <posX>0</posX>
       <posY>169</posY>
       <width>1920</width>
@@ -465,7 +465,7 @@ multiple view modes.
       <animation effect="fade" time="100">WindowOpen</animation>
       <animation effect="fade" time="100">WindowClose</animation>
       <type>imagelist</type>
-      <id>101</id>
+      <id>0</id>
       <posX>799</posX>
       <posY>262</posY>
       <width>260</width>
@@ -486,7 +486,7 @@ multiple view modes.
     <control>
       <animation effect="fade" time="100">WindowOpen</animation>
       <animation effect="fade" time="100">WindowClose</animation>
-      <id>1</id>
+      <id>0</id>
       <type>image</type>
       <posX>719</posX>
       <posY>90</posY>
@@ -501,7 +501,7 @@ multiple view modes.
       <animation effect="fade" time="100">WindowClose</animation>
       <description>Heading text label</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>796</posX>
       <posY>154</posY>
       <label>#MovingPictures.Translation.Movies.Label</label>
@@ -516,7 +516,7 @@ multiple view modes.
       <animation effect="fade" time="100">WindowOpen</animation>
       <animation effect="fade" time="100">WindowClose</animation>
       <type>image</type>
-      <id>60</id>
+      <id>0</id>
       <posX>278</posX>
       <posY>374</posY>
       <width>373</width>
@@ -530,7 +530,7 @@ multiple view modes.
       <animation effect="fade" time="100">WindowOpen</animation>
       <animation effect="fade" time="100">WindowClose</animation>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posY>307</posY>
       <posX>213</posX>
       <width>501</width>
@@ -556,7 +556,7 @@ multiple view modes.
     <control>
       <animation effect="slide" start="-60,0" end="0,0" tween="quadratic" easing="in" time="400" delay="600">WindowOpen</animation>
       <animation effect="slide" start="0,0" end="-60,0" tween="quadratic" easing="in" time="400" delay="100">WindowClose</animation>
-      <id>1</id>
+      <id>0</id>
       <type>image</type>
       <posX>0</posX>
       <posY>440</posY>
@@ -567,7 +567,7 @@ multiple view modes.
     <control>
       <animation effect="slide" start="0,-60" end="0,0" tween="quadratic" easing="in" time="400" delay="600">WindowOpen</animation>
       <animation effect="slide" start="0,0" end="0,-60" tween="quadratic" easing="in" time="400" delay="100">WindowClose</animation>
-      <id>1</id>
+      <id>0</id>
       <type>image</type>
       <posX>858</posX>
       <posY>0</posY>

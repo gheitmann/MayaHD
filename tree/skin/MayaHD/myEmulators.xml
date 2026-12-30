@@ -27,7 +27,7 @@
     <control>
       <description>listcontrol background</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>736</posX>
       <posY>215</posY>
       <width>1019</width>
@@ -41,7 +41,7 @@
     <control>
       <description>listcontrol background info</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>736</posX>
       <posY>953</posY>
       <width>1019</width>
@@ -82,7 +82,7 @@
         <animation effect="fade" time="200" reversible="false">Hidden</animation>
         <animation effect="zoom" start="100,100" end="200,200" center="683,384" time="200" reversible="false">Hidden</animation>
         <control>
-          <id>1</id>
+          <id>0</id>
           <type>image</type>
           <posX>719</posX>
           <posY>90</posY>
@@ -94,7 +94,7 @@
         <control>
           <description>Heading text label</description>
           <type>label</type>
-          <id>1</id>
+          <id>0</id>
           <posX>796</posX>
           <posY>154</posY>
           <label>924</label>
@@ -250,7 +250,7 @@
       <posY>562</posY>
       <width>379</width>
       <height>288</height>
-      <texture>Playing_cover.png</texture>
+      
     </control>
     <control>
       <animation effect="fade" time="500">WindowClose</animation>
@@ -388,7 +388,7 @@
     </control>
 	
     <control>
-      <id>1</id>
+      <id>0</id>
       <type>image</type>
       <posX>0</posX>
       <posY>457</posY>
@@ -396,7 +396,7 @@
       <visible>[facadeview.list|facadeview.smallicons|facadeview.largeicons]+Control.HasFocus(50)</visible>
     </control>
     <control>
-      <id>1</id>
+      <id>0</id>
       <type>image</type>
       <posX>858</posX>
       <posY>0</posY>

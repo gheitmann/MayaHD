@@ -42,7 +42,7 @@
 
     <type>label</type>
 
-    <id>1</id>
+    <id>0</id>
 
     <posX>265</posX>
 
@@ -52,7 +52,7 @@
 
     <height>96</height>
 
-    <font>TitanLight32</font>
+    <font>font32</font>
 
     <textcolor>ff000000</textcolor>
 
@@ -242,7 +242,7 @@
 
 		<description>Episodes count</description>
 
-		<id>640</id>
+		<id>0</id>
 
 	  <posX>96</posX>
 
@@ -276,7 +276,7 @@
 
     <type>image</type>
 
-    <id>1</id>
+    <id>0</id>
 
 		<posX>1222</posX>
 
@@ -286,7 +286,7 @@
 
     <height>506</height>
 
-    <texture>list_lines.png</texture>
+    texturelist_lines.pnglist_lines.png
 
     <visible>facadeview.list + control.isvisible(50)</visible>
 

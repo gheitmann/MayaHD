@@ -43,7 +43,7 @@
       </control>
 
     <control>
-      <id>1</id>
+      <id>0</id>
       <description>no preview logo</description>
       <type>image</type>
       <visible>Control.IsVisible(50)</visible>
@@ -181,7 +181,7 @@
 		<control>
 			<description>Menu label</description>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>128</posX>
 			<posY>114</posY>
 			<label>924</label>
@@ -343,7 +343,7 @@
     </control>
 	
     <control>
-      <id>1</id>
+      <id>0</id>
       <type>image</type>
       <visible>Control.HasFocus(50)</visible>
       <posX>0</posX>

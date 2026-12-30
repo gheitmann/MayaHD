@@ -33,7 +33,7 @@
       <width>500</width>
       <label>#Trakt.Translation.Lists.Label</label>
       <textcolor>00b7ff</textcolor>
-      <font>TitanLight20</font>
+      <font>AvalonLight20</font>
       <animation effect="fade" time="250">WindowOpen</animation>
       <animation effect="fade" time="250">WindowClose</animation>
     </control>
