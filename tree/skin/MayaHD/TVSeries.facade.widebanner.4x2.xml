@@ -94,7 +94,7 @@
 
     <textcolor>FFFFFFFF</textcolor>
 
-    <font>TitanLight12</font>
+    <font>font12</font>
 
 	  <visible>control.isvisible(1237)</visible>
 
@@ -126,7 +126,7 @@
 
     <align>left</align>
 
-    <font>TitanLight12</font>
+    <font>font12</font>
 
     <textcolor>000000</textcolor>
 
@@ -162,7 +162,7 @@
 
     <textcolor>FFFFFFFF</textcolor>
 
-    <font>TitanLight12</font>
+    <font>font12</font>
 
 	  <visible>control.isvisible(1238)+control.isvisible(1242)</visible>
 
@@ -188,7 +188,7 @@
 
     <align>left</align>
 
-    <font>TitanLight12</font>
+    <font>font12</font>
 
     <textcolor>000000</textcolor>
 
@@ -226,7 +226,7 @@
 
     <textcolor>FFFFFFFF</textcolor>
 
-    <font>TitanLight12</font>
+    <font>font12</font>
 
 		<visible>Control.IsVisible(1239)+facadeview.list</visible>
 
@@ -252,7 +252,7 @@
 
     <align>left</align>
 
-    <font>TitanLight12</font>
+    <font>font12</font>
 
     <textcolor>000000</textcolor>
 
@@ -674,7 +674,7 @@
 
         		<textYOff3>14</textYOff3>
 
-                <font3>font2</font3>
+                <font3>font10</font3>
 
                 <itemWidth>110</itemWidth>
 

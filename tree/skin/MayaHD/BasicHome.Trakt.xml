@@ -28,7 +28,7 @@
         <posY>389</posY>
         <width>590</width>
         <label>#Trakt.Translation.TrendingMovies.Label</label>
-        <font>AvalonLight20</font>
+        <font>Segoe Light20</font>
         <textcolor>FFFFFFFF</textcolor>
       </control>
       <control>
@@ -39,7 +39,7 @@
         <posY>389</posY>
         <width>590</width>
         <label>#Trakt.Translation.TrendingShows.Label</label>
-        <font>AvalonLight20</font>
+        <font>Segoe Light20</font>
         <textcolor>FFFFFFFF</textcolor>
       </control>
       <control>

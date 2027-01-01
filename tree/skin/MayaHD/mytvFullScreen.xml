@@ -58,7 +58,7 @@
       <posX>1721</posX>
       <posY>43</posY>
       <label>-</label>
-      <font>mediastream12tcb</font>
+      <font>font12</font>
       <visible>no</visible>
       <align>right</align>
     </control>
@@ -253,7 +253,7 @@
       <width>1217</width>
       <label>-</label>
       <align>left</align>
-      <font>dingbats</font>
+      <font>font14</font>
       <textcolor>FFFFFFFF</textcolor>
       <visible>yes</visible>
     </control>
@@ -267,7 +267,7 @@
       <width>1217</width>
       <label>-</label>
       <align>left</align>
-      <font>dingbats</font>
+      <font>font14</font>
       <textcolor>FFFFFFFF</textcolor>
       <visible>yes</visible>
     </control>
@@ -281,7 +281,7 @@
       <width>1217</width>
       <label>-</label>
       <align>left</align>
-      <font>dingbats</font>
+      <font>font14</font>
       <textcolor>FFFFFFFF</textcolor>
       <visible>yes</visible>
     </control>
@@ -295,7 +295,7 @@
       <width>1217</width>
       <label>-</label>
       <align>left</align>
-      <font>dingbats</font>
+      <font>font14</font>
       <textcolor>FFFFFFFF</textcolor>
       <visible>yes</visible>
     </control>

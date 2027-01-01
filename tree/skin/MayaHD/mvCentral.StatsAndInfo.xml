@@ -110,7 +110,7 @@
 
       <posY>900</posY>
 
-      <font>TitanLight12</font>
+      <font>font12</font>
 
       <textcolor>black</textcolor>
 
@@ -162,7 +162,7 @@
 
       <width>855</width>
 
-      <font>AvalonLight20</font>
+      <font>Segoe Light20</font>
 
       <textcolor>ffffff</textcolor>
 

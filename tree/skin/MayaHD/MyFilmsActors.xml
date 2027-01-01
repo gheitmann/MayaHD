@@ -448,7 +448,7 @@
 			<posY>30</posY>
 			<width>1220</width>
 			<align>center</align>
-			<font>AvalonLight20</font>
+			<font>Segoe Light20</font>
 			<label>#myfilms.translatedtitle</label>
 			<visible>[facadeview.smallicons|facadeview.largeicons]+[control.hasfocus(10401)]</visible>
 			<animation effect="fade" time="250">visiblechange</animation>

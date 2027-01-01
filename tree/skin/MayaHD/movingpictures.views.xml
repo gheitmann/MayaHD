@@ -224,7 +224,7 @@
 
       <label>#MovingPictures.UserMovieSettings.Progress%</label>
 
-      <font>TitanLight12</font>
+      <font>font12</font>
 
       <align>center</align>
 
@@ -1214,7 +1214,7 @@
 
       <width>475</width>
 
-      <font>TitanLight12</font>
+      <font>font12</font>
 
       <textcolor>FF000000</textcolor>
 

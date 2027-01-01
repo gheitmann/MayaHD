@@ -168,7 +168,7 @@
 				<width>185</width>
 				<align>left</align>
         <label>#WorldWeather.TodayCondition</label>
-        <font>AvalonLight12</font>
+        <font>Segoe Light12</font>
         <textcolor>6aa5cb</textcolor>
       </control>
 	  

@@ -250,7 +250,7 @@
 
       <textcolor>FFFFFFFF</textcolor>
 
-      <font>TitanLight12</font>
+      <font>font12</font>
 
       <visible>!string.equals(#Trakt.Person.Name,)</visible>
 

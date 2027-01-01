@@ -212,7 +212,7 @@
 
       <textcolor>FFFFFFFF</textcolor>
 
-      <font>TitanLight12</font>
+      <font>font12</font>
 
       <animation effect="fade" time="250">WindowOpen</animation>
 
@@ -240,7 +240,7 @@
 
       <align>left</align>
 
-      <font>TitanLight12</font>
+      <font>font12</font>
 
       <textcolor>000000</textcolor>
 

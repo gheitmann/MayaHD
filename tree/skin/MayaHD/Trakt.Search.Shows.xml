@@ -144,7 +144,7 @@
       <posY>94</posY>
       <align>left</align>
       <textcolor>FFFFFFFF</textcolor>
-      <font>TitanLight12</font>
+      <font>font12</font>
   		<animation effect="fade" time="250">WindowOpen</animation>
   		<animation effect="fade" time="250">WindowClose</animation>
     </control>
@@ -159,7 +159,7 @@
   	  <posX>96</posX>
       <posY>998</posY>
       <align>left</align>
-      <font>TitanLight12</font>
+      <font>font12</font>
       <textcolor>000000</textcolor>
     	<visible>[facadeview.list | facadeview.smallicons | facadeview.largeicons | facadeview.filmstrip | facadeview.coverflow] + control.isvisible(50)</visible>
     	<animation effect="fade" time="250">WindowOpen</animation>

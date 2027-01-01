@@ -5,7 +5,7 @@ MediaPortal 1.39. Based on the last public release 1.7.0.0.
 
 ## Status
 
-Latest package: `MayaHD-1.8.2.4-MP139.mpe1` (105,033,519 bytes); fixes the BasicHome overlay: the five menu rows keep keyboard focus on the middle row (controls 8501-8505 pin up/down/right to 8503), draw in `Segoe Light32` instead of `font32`, the left arrow opens the exit/sleep column again, a mouse click no longer selects the centred menu entry, and the plugin no longer blocks a timer thread on the GUI thread during shutdown (`SendThreadCallback` instead of `SendThreadCallbackAndWait`). The package manifest uses the `Default` file group and the standard Welcome / Install / Setup Complete wizard flow.
+Latest package: `MayaHD-1.8.2.4-MP139.mpe1` (105,033,188 bytes); fixes the BasicHome overlay: the five menu rows keep keyboard focus on the middle row (controls 8501-8505 pin up/down/right to 8503), draw in `Segoe Light32` instead of `font32`, the left arrow opens the exit/sleep column again, a mouse click no longer selects the centred menu entry, and the plugin no longer blocks a timer thread on the GUI thread during shutdown (`SendThreadCallback` instead of `SendThreadCallbackAndWait`). `fonts.xml` is consolidated from 34 to 26 entries: eight legacy alias names were identical to an existing entry and are merged into it, so every defined font stays inside the 30-slot table of the MediaPortal font engine (it silently drops every font with an index above 29, which is why all `Segoe Light22/32/36/40` text was invisible). The package manifest uses the `Default` file group and the standard Welcome / Install / Setup Complete wizard flow.
 
 | Item | Value |
 |---|---|
@@ -13,8 +13,8 @@ Latest package: `MayaHD-1.8.2.4-MP139.mpe1` (105,033,519 bytes); fixes the Basic
 | XML at audit | 479, 0 parse errors |
 | Images | 1,771, none over 1920 px |
 | Windows in run | Basic Home and classic Home load with functional menus, 0 type errors in log |
-| Package | `MayaHD-1.8.2.4-MP139.mpe1`, 105,033,519 bytes, 2,685 files, GUID `6c2951fd-0cb9-4d3d-b575-6992f429fe1c` |
-| SHA-256 | `5179259cddf7277148f20632b08c9126081f39608d25d5437194d2ad5fac9415` |
+| Package | `MayaHD-1.8.2.4-MP139.mpe1`, 105,033,188 bytes, 2,685 files, GUID `6c2951fd-0cb9-4d3d-b575-6992f429fe1c` |
+| SHA-256 | `d85d00a44a71dc29bd37ceb6f7b2045b3207a6c43dc8a0df9a142c7a46001cbf` |
 
 ## Plugin layout ownership (1.8.0.4)
 
@@ -54,7 +54,7 @@ Latest package: `MayaHD-1.8.2.4-MP139.mpe1` (105,033,519 bytes); fixes the Basic
   portable clients: FritzBox window 464554871 opens on x64 and x86, 0 missing
   controls, 0 skin errors. Open conflicts now 6: MPEIPlugin, MyEmulators,
   MyFilms, MyPrograms, ShowTimes, WorldClock.
-- 1.8.2.4: BasicHome overlay: rows 8501-8505 pin up/down/right focus to the middle row 8503, use `Segoe Light32` (MayaType Light) instead of `font32`, left arrow opens the exit/sleep column again (and its buttons return to 8503); the plugin ignores mouse clicks (`ACTION_MOUSE_CLICK`) for selection and queues GUI callbacks without waiting so a shutdown does not block a timer thread.
+- 1.8.2.4: BasicHome overlay: rows 8501-8505 pin up/down/right focus to the middle row 8503, use `Segoe Light32` (MayaType Light) instead of `font32`, left arrow opens the exit/sleep column again (and its buttons return to 8503); the plugin ignores mouse clicks (`ACTION_MOUSE_CLICK`) for selection and queues GUI callbacks without waiting so a shutdown does not block a timer thread. `fonts.xml` keeps its font count at 26: eight duplicate alias entries (`font2`, `font12bold`, `AvalonLight12`, `AvalonLight20`, `TitanLight12`, `mediastream12tcb`, `mediastream16`, `dingbats`) had exactly the same family, height and style as an existing entry and are merged into it (172 references in 54 skin files rewritten). The MediaPortal font engine holds 30 fonts; with 34 entries five fonts (`Segoe Light22`, `Light26`, `Light32`, `Light36`, `Light40`) were past its limit and drew no text.
 - 1.8.2.3: MPEIPlugin compatibility stub controls added to the Extensions layouts where the skin's older layout lacked the bound control ids (myextensions2.xml 9/10/11, myextensions2settings.xml 3, myextensions2info.xml 9); P4 sweep after standalone install into both portable clients: MPEIPlugin window 801 opens on all 21 complete skins x64 and x86 with 0 missing controls, 0 skin errors.
 - 1.8.0.8: `myprograms.xml` adapted to the 1.39 MyPrograms layout contract: View-As is a menubutton (control 2), Switch View moves to the views menubutton (control 5), Refresh becomes control 4, the window imports the skin's own `common.facade.pictures.xml` facade (control 50, the window had no facade) and carries the invisible sort button stub (control 3). MyPrograms no longer logs missing control ids, button type conversion errors or the page load exception for MayaHD. P4 sweep after standalone install into both portable clients: MyPrograms window 3 opens on x64 and x86, 0 missing controls, 0 log errors, 0 skin errors.
 - 1.8.0.7: `myEmulators.xml` carries the invisible MyEmulators compatibility stub

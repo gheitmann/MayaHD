@@ -32,7 +32,7 @@
       <posY>635</posY>
       <label>-</label>
       <align>left</align>
-      <font>mediastream16</font>
+      <font>font16</font>
     </control>
   </controls>
 </window>

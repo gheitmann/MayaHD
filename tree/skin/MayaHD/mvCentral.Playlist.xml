@@ -202,7 +202,7 @@
 
       <align>left</align>
 
-      <font>TitanLight12</font> 
+      <font>font12</font> 
 
       <width>600</width>
 
@@ -358,7 +358,7 @@
 
       <posY>1000</posY>
 
-      <font>TitanLight12</font>
+      <font>font12</font>
 
       <align>left</align>
 

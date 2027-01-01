@@ -1976,7 +1976,7 @@ This file should contain the details view
 
       <width>970</width>
 
-      <font>TitanLight12</font>
+      <font>font12</font>
 
       <textcolor>FFffffff</textcolor>
 
@@ -2074,7 +2074,7 @@ This file should contain the details view
 
       <width>475</width>
 
-      <font>TitanLight12</font>
+      <font>font12</font>
 
       <align>right</align>
 

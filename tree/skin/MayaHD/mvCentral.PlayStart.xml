@@ -390,7 +390,7 @@
 
         <textcolor>FF00b7ff</textcolor>
 
-        <font>AvalonLight20</font>
+        <font>Segoe Light20</font>
 
       </control>
 
@@ -416,7 +416,7 @@
 
         <align>right</align>
 
-        <font>AvalonLight20</font>
+        <font>Segoe Light20</font>
 
       </control>
 
@@ -690,7 +690,7 @@
 
         <align>right</align>
 
-        <font>TitanLight12</font>
+        <font>font12</font>
 
       </control>
 
@@ -716,7 +716,7 @@
 
         <textcolor>FF00b7ff</textcolor>
 
-        <font>TitanLight12</font>
+        <font>font12</font>
 
       </control>
 

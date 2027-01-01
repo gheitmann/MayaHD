@@ -151,7 +151,7 @@
       <width>1600</width>
       <align>left</align>
       <label>#(L(126)) | #webbrowser.status</label>
-      <font>font2</font>
+      <font>font10</font>
       <textcolor>ff6b6b6b</textcolor>
       <shadowAngle>0</shadowAngle>
       <shadowDistance>0</shadowDistance>
@@ -167,7 +167,7 @@
       <width>425</width>
       <align>right</align>
       <label>#(L(216)) | #webbrowser.zoom%</label>
-      <font>font2</font>
+      <font>font10</font>
       <textcolor>ff6b6b6b</textcolor>
       <shadowAngle>0</shadowAngle>
       <shadowDistance>0</shadowDistance>
@@ -184,7 +184,7 @@
       <width>425</width>
       <align>right</align>
       <label>#(L(216)) | 100%</label>
-      <font>font2</font>
+      <font>font10</font>
       <textcolor>ff6b6b6b</textcolor>
       <shadowAngle>0</shadowAngle>
       <shadowDistance>0</shadowDistance>

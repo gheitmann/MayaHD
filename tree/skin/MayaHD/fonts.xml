@@ -9,14 +9,6 @@
   </font>
 
   <font>
-    <name>font2</name>
-    <filename>MayaType UI</filename>
-    <height>10</height>
-    <start>0</start>
-    <end>1536</end>
-  </font>
-
-  <font>
     <name>font22</name>
     <filename>MayaType UI</filename>
     <height>22</height>
@@ -30,15 +22,6 @@
     <height>32</height>
     <start>0</start>
     <end>1536</end>
-  </font>
-
-  <font>
-    <name>font12bold</name>
-    <filename>MayaType UI</filename>
-    <height>12</height>
-    <start>0</start>
-    <end>1536</end>
-    <bold>yes</bold>
   </font>
 
   <font>
@@ -76,53 +59,6 @@
     <end>1536</end>
   </font>
 
-  <font>
-    <name>AvalonLight12</name>
-    <filename>MayaType Light</filename>
-    <height>12</height>
-    <start>0</start>
-    <end>1536</end>
-  </font>
-
-  <font>
-    <name>AvalonLight20</name>
-    <filename>MayaType Light</filename>
-    <height>20</height>
-    <start>0</start>
-    <end>1536</end>
-  </font>
-
-  <font>
-    <name>TitanLight12</name>
-    <filename>MayaType UI</filename>
-    <height>12</height>
-    <start>0</start>
-    <end>1536</end>
-  </font>
-
-  <font>
-    <name>mediastream12tcb</name>
-    <filename>MayaType UI</filename>
-    <height>12</height>
-    <start>0</start>
-    <end>1536</end>
-  </font>
-
-  <font>
-    <name>mediastream16</name>
-    <filename>MayaType UI</filename>
-    <height>16</height>
-    <start>0</start>
-    <end>1536</end>
-  </font>
-
-  <font>
-    <name>dingbats</name>
-    <filename>MayaType UI</filename>
-    <height>14</height>
-    <start>0</start>
-    <end>1536</end>
-  </font>
   <font>
     <name>font10</name>
     <filename>MayaType UI</filename>

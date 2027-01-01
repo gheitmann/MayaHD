@@ -250,7 +250,7 @@
 			<posX>700</posX>
 			<posY>355</posY>
 			<label>Daylight</label>
-			<font>font12bold</font>
+			<font>fontB12</font>
 			<visible>string.equals(#WorldWeather.View,Condition)</visible>
 		</control>
 		<control>
@@ -260,7 +260,7 @@
 			<posX>850</posX>
 			<posY>355</posY>
 			<label>#WorldWeather.LocationDaylightStart - #WorldWeather.LocationDaylightEnd</label>
-			<font>font12bold</font>
+			<font>fontB12</font>
 			<visible>string.equals(#WorldWeather.View,Condition)</visible>
 		</control>
 
