@@ -5,7 +5,7 @@ MediaPortal 1.39. Based on the last public release 1.7.0.0.
 
 ## Status
 
-Latest package: `MayaHD-1.8.2.3-MP139.mpe1` (105,033,388 bytes); rebuilds `LegacyBasicHomePlugin.dll` with `SetBlank("#subitem1")` on submenu exit so stale submenu labels and arrows are cleared.
+Latest package: `MayaHD-1.8.2.3-MP139.mpe1` (105,033,352 bytes); rebuilds `LegacyBasicHomePlugin.dll` with `SetBlank("#subitem1")` on submenu exit so stale submenu labels and arrows are cleared. The package manifest was repaired in place: the file group is named `Default` and the wizard sections use the standard Welcome / Install / Setup Complete flow, so the installer wizard starts without a NullReferenceException (payload files unchanged).
 
 | Item | Value |
 |---|---|
@@ -13,8 +13,8 @@ Latest package: `MayaHD-1.8.2.3-MP139.mpe1` (105,033,388 bytes); rebuilds `Legac
 | XML at audit | 479, 0 parse errors |
 | Images | 1,771, none over 1920 px |
 | Windows in run | Basic Home and classic Home load with functional menus, 0 type errors in log |
-| Package | `MayaHD-1.8.2.3-MP139.mpe1`, 105,033,388 bytes, 2,685 files, GUID `6c2951fd-0cb9-4d3d-b575-6992f429fe1c` |
-| SHA-256 | `91fdcd4262a337dcfb6876673688524ae8541991b69614974dd43cf49726d870` |
+| Package | `MayaHD-1.8.2.3-MP139.mpe1`, 105,033,352 bytes, 2,685 files, GUID `6c2951fd-0cb9-4d3d-b575-6992f429fe1c` |
+| SHA-256 | `79bb69b921b5790c93e2773edd5242f163fe7fb10fbf45d9239f696fe81f140b` |
 
 ## Plugin layout ownership (1.8.0.4)
 
