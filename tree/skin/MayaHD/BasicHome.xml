@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <window>
   <id>35</id>
-  <defaultcontrol>901</defaultcontrol>
+  <defaultcontrol>8503</defaultcontrol>
   <define>#labelFont:Segoe Light32</define>
   <define>#selectedfont:Segoe Light32</define>
   <define>#menuitemFocus:FFFFFFFF</define>
@@ -349,7 +349,7 @@
 					<textureNoFocus>shutdown_button_nofocus.png</textureNoFocus>
 					<textureFocus>shutdown_button_focus.png</textureFocus>
 					<action>99</action>
-					<onright>901</onright>
+					<onright>8503</onright>
 					<onup>2</onup>
 					<ondown>4</ondown>
 					<label>1030</label>
@@ -367,7 +367,7 @@
 					<textureNoFocus>restart_button_nofocus.png</textureNoFocus>
 					<textureFocus>restart_button_focus.png</textureFocus>
 					<action>98</action>
-					<onright>901</onright>
+					<onright>8503</onright>
 					<onup>3</onup>
 					<ondown>2</ondown>
 					<label>1031</label>
@@ -386,7 +386,7 @@
 					<textureNoFocus>exit_button_nofocus.png</textureNoFocus>
 					<textureFocus>exit_button_focus.png</textureFocus>
 					<action>97</action>
-					<onright>901</onright>
+					<onright>8503</onright>
 					<onup>4</onup>
 					<ondown>3</ondown>
 					<label>Exit</label>
@@ -404,7 +404,7 @@
 					<textureNoFocus>timer_button_unfocus.png</textureNoFocus>
 					<textureFocus>timer_button_focus.png</textureFocus>
 					<hyperlink>7969</hyperlink>
-					<onright>901</onright>
+					<onright>8503</onright>
 					<visible>!string.equals(#SleepControl.Text,)+plugin.isenabled(Sleep Control)</visible>
 					<onup>4</onup>
 					<ondown>2</ondown>
@@ -1199,7 +1199,7 @@
     <id>8500</id>
     <description>Legacy plugin menu</description>
     <type>group</type>
-    <defaultcontrol>8501</defaultcontrol>
+    <defaultcontrol>8503</defaultcontrol>
     <control>
       <description>Legacy plugin menu row</description>
       <type>button</type>
@@ -1209,15 +1209,15 @@
       <width>780</width>
       <height>104</height>
       <label> </label>
-      <font>font32</font>
+      <font>Segoe Light32</font>
       <textcolor>FFFFFFFF</textcolor>
       <textcolorNoFocus>ff6aa5cb</textcolorNoFocus>
       <textureFocus>-</textureFocus>
       <textureNoFocus>-</textureNoFocus>
-      <onup>8505</onup>
-      <ondown>8502</ondown>
-      <onleft>8501</onleft>
-      <onright>8501</onright>
+      <onup>8503</onup>
+      <ondown>8503</ondown>
+      <onleft>2</onleft>
+      <onright>8503</onright>
     </control>
     <control>
       <description>Legacy plugin menu row</description>
@@ -1228,15 +1228,15 @@
       <width>780</width>
       <height>104</height>
       <label> </label>
-      <font>font32</font>
+      <font>Segoe Light32</font>
       <textcolor>FFFFFFFF</textcolor>
       <textcolorNoFocus>ff6aa5cb</textcolorNoFocus>
       <textureFocus>-</textureFocus>
       <textureNoFocus>-</textureNoFocus>
-      <onup>8501</onup>
+      <onup>8503</onup>
       <ondown>8503</ondown>
-      <onleft>8502</onleft>
-      <onright>8502</onright>
+      <onleft>2</onleft>
+      <onright>8503</onright>
     </control>
     <control>
       <description>Legacy plugin menu row</description>
@@ -1247,14 +1247,14 @@
       <width>780</width>
       <height>104</height>
       <label> </label>
-      <font>font32</font>
+      <font>Segoe Light32</font>
       <textcolor>FFFFFFFF</textcolor>
       <textcolorNoFocus>ff6aa5cb</textcolorNoFocus>
       <textureFocus>-</textureFocus>
       <textureNoFocus>-</textureNoFocus>
-      <onup>8502</onup>
-      <ondown>8504</ondown>
-      <onleft>8503</onleft>
+      <onup>8503</onup>
+      <ondown>8503</ondown>
+      <onleft>2</onleft>
       <onright>8503</onright>
     </control>
     <control>
@@ -1266,15 +1266,15 @@
       <width>780</width>
       <height>104</height>
       <label> </label>
-      <font>font32</font>
+      <font>Segoe Light32</font>
       <textcolor>FFFFFFFF</textcolor>
       <textcolorNoFocus>ff6aa5cb</textcolorNoFocus>
       <textureFocus>-</textureFocus>
       <textureNoFocus>-</textureNoFocus>
       <onup>8503</onup>
-      <ondown>8505</ondown>
-      <onleft>8504</onleft>
-      <onright>8504</onright>
+      <ondown>8503</ondown>
+      <onleft>2</onleft>
+      <onright>8503</onright>
     </control>
     <control>
       <description>Legacy plugin menu row</description>
@@ -1285,15 +1285,15 @@
       <width>780</width>
       <height>104</height>
       <label> </label>
-      <font>font32</font>
+      <font>Segoe Light32</font>
       <textcolor>FFFFFFFF</textcolor>
       <textcolorNoFocus>ff6aa5cb</textcolorNoFocus>
       <textureFocus>-</textureFocus>
       <textureNoFocus>-</textureNoFocus>
-      <onup>8504</onup>
-      <ondown>8501</ondown>
-      <onleft>8505</onleft>
-      <onright>8505</onright>
+      <onup>8503</onup>
+      <ondown>8503</ondown>
+      <onleft>2</onleft>
+      <onright>8503</onright>
     </control>
   </control>
 </controls>

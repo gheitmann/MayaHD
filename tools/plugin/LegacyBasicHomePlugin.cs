@@ -314,7 +314,7 @@ namespace ProcessPlugins.LegacyBasicHomePlugin
                     SetNeighbours(); SetSubmenu(); UpdateBackground(previousPointer, pointer);
                 }
             }
-            else if (w == 7 || w == 2001)
+            else if (w == 7)
             {
                 SelectCurrent();
             }
@@ -373,7 +373,10 @@ namespace ProcessPlugins.LegacyBasicHomePlugin
             }
             try
             {
-                GUIWindowManager.SendThreadCallbackAndWait(callback, 0, 0, null);
+                // Queue the callback without waiting: the GUI thread may be busy
+                // or already shutting down, and a blocked timer thread freezes
+                // MediaPortal on exit.
+                GUIWindowManager.SendThreadCallback(callback, 0, 0, null);
             }
             catch (Exception ex)
             {
@@ -384,6 +387,7 @@ namespace ProcessPlugins.LegacyBasicHomePlugin
         private void OnPropertyChanged(string tag, string tagValue)
         {
             if (!started) return;
+            if (tag != "#currentmoduleid" && tag != "#highlightedbutton" && tag != "#homeitem") return;
             RunOnGuiThread((p1, p2, data) =>
             {
                 if (!started) return 0;
@@ -391,7 +395,7 @@ namespace ProcessPlugins.LegacyBasicHomePlugin
                 {
                     SetNeighbours();
                     SetSubmenu();
-                    try { GUIControl.FocusControl(BasicHomeWindow, 901); } catch { }
+                    try { GUIControl.FocusControl(BasicHomeWindow, isMayaHd ? 8503 : 901); } catch { }
                 }
                 else if (tag == "#highlightedbutton" && tagValue != null && tagValue.StartsWith("#subitem"))
                 {
@@ -418,15 +422,23 @@ namespace ProcessPlugins.LegacyBasicHomePlugin
             if (Interlocked.Exchange(ref focusTickPending, 1) != 0) return;
             try
             {
-                RunOnGuiThread((p1, p2, data) =>
+                if (IsGuiThread())
                 {
-                    if (started) FocusTimerTick();
+                    try { FocusTimerTick(); }
+                    finally { Interlocked.Exchange(ref focusTickPending, 0); }
+                    return;
+                }
+                GUIWindowManager.SendThreadCallback((p1, p2, data) =>
+                {
+                    try { if (started) FocusTimerTick(); }
+                    finally { Interlocked.Exchange(ref focusTickPending, 0); }
                     return 0;
-                });
+                }, 0, 0, null);
             }
-            finally
+            catch (Exception ex)
             {
                 Interlocked.Exchange(ref focusTickPending, 0);
+                Log.Error("LegacyBasicHome: GUI thread callback failed: {0}", ex.Message);
             }
         }
 
@@ -437,21 +449,18 @@ namespace ProcessPlugins.LegacyBasicHomePlugin
                 focusedOnce = false;
                 return;
             }
+            if (focusedOnce) return;
             try
             {
                 GUIWindow w = GUIWindowManager.GetWindow(BasicHomeWindow);
                 if (w == null) return;
-                GUIControl c = w.GetControl(901);
+                GUIControl c = w.GetControl(isMayaHd ? 8503 : 901);
                 if (c == null) return;
-                if (!focusedOnce)
-                {
-                    if (isMayaHd) { GUIControl.FocusControl(BasicHomeWindow, 8501); focusedOnce = true; }
-                    else if (!isReflex) { GUIControl.FocusControl(BasicHomeWindow, 901); focusedOnce = true; }
-                    else focusedOnce = true;
-                }
+                if (isMayaHd) { GUIControl.FocusControl(BasicHomeWindow, 8503); focusedOnce = true; }
+                else if (!isReflex) { GUIControl.FocusControl(BasicHomeWindow, 901); focusedOnce = true; }
+                else focusedOnce = true;
                 SetNeighbours();
-                GUIControl c302 = w.GetControl(302);
-                GUIControl c102 = w.GetControl(102);
+                SetSubmenu();
             }
             catch (Exception ex) { Log.Info("LegacyBasicHome: focus error " + ex.Message); }
         }
@@ -460,12 +469,12 @@ namespace ProcessPlugins.LegacyBasicHomePlugin
         {
             bool wasStarted = started;
             started = false;
-            if (focusTimer != null) { focusTimer.Dispose(); focusTimer = null; }
             if (wasStarted)
             {
                 GUIGraphicsContext.OnNewAction -= OnAction;
                 GUIPropertyManager.OnPropertyChanged -= OnPropertyChanged;
             }
+            if (focusTimer != null) { focusTimer.Dispose(); focusTimer = null; }
         }
 
         public string PluginName() { return "Legacy BasicHome (Maya/MayaHD/Reflex)"; }

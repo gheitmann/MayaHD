@@ -5,7 +5,7 @@ MediaPortal 1.39. Based on the last public release 1.7.0.0.
 
 ## Status
 
-Latest package: `MayaHD-1.8.2.3-MP139.mpe1` (105,033,352 bytes); rebuilds `LegacyBasicHomePlugin.dll` with `SetBlank("#subitem1")` on submenu exit so stale submenu labels and arrows are cleared. The package manifest was repaired in place: the file group is named `Default` and the wizard sections use the standard Welcome / Install / Setup Complete flow, so the installer wizard starts without a NullReferenceException (payload files unchanged).
+Latest package: `MayaHD-1.8.2.4-MP139.mpe1` (105,033,519 bytes); fixes the BasicHome overlay: the five menu rows keep keyboard focus on the middle row (controls 8501-8505 pin up/down/right to 8503), draw in `Segoe Light32` instead of `font32`, the left arrow opens the exit/sleep column again, a mouse click no longer selects the centred menu entry, and the plugin no longer blocks a timer thread on the GUI thread during shutdown (`SendThreadCallback` instead of `SendThreadCallbackAndWait`). The package manifest uses the `Default` file group and the standard Welcome / Install / Setup Complete wizard flow.
 
 | Item | Value |
 |---|---|
@@ -13,8 +13,8 @@ Latest package: `MayaHD-1.8.2.3-MP139.mpe1` (105,033,352 bytes); rebuilds `Legac
 | XML at audit | 479, 0 parse errors |
 | Images | 1,771, none over 1920 px |
 | Windows in run | Basic Home and classic Home load with functional menus, 0 type errors in log |
-| Package | `MayaHD-1.8.2.3-MP139.mpe1`, 105,033,352 bytes, 2,685 files, GUID `6c2951fd-0cb9-4d3d-b575-6992f429fe1c` |
-| SHA-256 | `79bb69b921b5790c93e2773edd5242f163fe7fb10fbf45d9239f696fe81f140b` |
+| Package | `MayaHD-1.8.2.4-MP139.mpe1`, 105,033,519 bytes, 2,685 files, GUID `6c2951fd-0cb9-4d3d-b575-6992f429fe1c` |
+| SHA-256 | `5179259cddf7277148f20632b08c9126081f39608d25d5437194d2ad5fac9415` |
 
 ## Plugin layout ownership (1.8.0.4)
 
@@ -54,6 +54,7 @@ Latest package: `MayaHD-1.8.2.3-MP139.mpe1` (105,033,352 bytes); rebuilds `Legac
   portable clients: FritzBox window 464554871 opens on x64 and x86, 0 missing
   controls, 0 skin errors. Open conflicts now 6: MPEIPlugin, MyEmulators,
   MyFilms, MyPrograms, ShowTimes, WorldClock.
+- 1.8.2.4: BasicHome overlay: rows 8501-8505 pin up/down/right focus to the middle row 8503, use `Segoe Light32` (MayaType Light) instead of `font32`, left arrow opens the exit/sleep column again (and its buttons return to 8503); the plugin ignores mouse clicks (`ACTION_MOUSE_CLICK`) for selection and queues GUI callbacks without waiting so a shutdown does not block a timer thread.
 - 1.8.2.3: MPEIPlugin compatibility stub controls added to the Extensions layouts where the skin's older layout lacked the bound control ids (myextensions2.xml 9/10/11, myextensions2settings.xml 3, myextensions2info.xml 9); P4 sweep after standalone install into both portable clients: MPEIPlugin window 801 opens on all 21 complete skins x64 and x86 with 0 missing controls, 0 skin errors.
 - 1.8.0.8: `myprograms.xml` adapted to the 1.39 MyPrograms layout contract: View-As is a menubutton (control 2), Switch View moves to the views menubutton (control 5), Refresh becomes control 4, the window imports the skin's own `common.facade.pictures.xml` facade (control 50, the window had no facade) and carries the invisible sort button stub (control 3). MyPrograms no longer logs missing control ids, button type conversion errors or the page load exception for MayaHD. P4 sweep after standalone install into both portable clients: MyPrograms window 3 opens on x64 and x86, 0 missing controls, 0 log errors, 0 skin errors.
 - 1.8.0.7: `myEmulators.xml` carries the invisible MyEmulators compatibility stub
