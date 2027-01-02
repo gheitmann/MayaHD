@@ -1,5 +1,13 @@
 # MayaHD for MediaPortal 1.39
 
+## Original project
+
+- Original repository: https://www.team-mediaportal.com/extensions/skins/widescreen/mayahd-skin
+- Original author(s): Team Maya (Joost, Nico & Dennis)
+- Licence: GNU General Public License (per the original extension listing).
+- This repository is an unofficial MediaPortal 1.39 port maintained by the
+  Mediaportal-Plugin-Team. All credit for the original work remains with its authors.
+
 Unofficial port of the **MayaHD** skin (Team Maya: joostzilla, ncoh, dlarge500) to
 MediaPortal 1.39. Based on the last public release 1.7.0.0.
 
