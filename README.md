@@ -95,6 +95,17 @@ Latest package: `MayaHD-1.8.2.4-MP139.mpe1` (105,033,188 bytes); fixes the Basic
 Use the Extension Manager: **File -> Install package** and select the `.mpe1`.
 MayaHD is not in the MPE extension list, so there is no update via that list.
 
+### Fonts
+
+The skin uses the three MayaType fonts (`mayatypelight.ttf`, `mayatypeui.ttf`
+and `mayatypeuitvg.ttf`). These files carry Microsoft Segoe Media Center
+copyright and EULA metadata; the licence allows use with the product they came
+with but does not permit redistribution. They are therefore not included in
+the MPEI package. Install the three fonts manually before starting
+MediaPortal; the original MayaHD project provides them on the MayaHD Fonts
+wiki page:
+<https://www.team-mediaportal.com/wiki/display/MediaPortal1/MayaHD+Fonts>
+
 ## Origin and rights
 
 Original: MayaHD by Team Maya, published in the MediaPortal forum
