@@ -5,7 +5,7 @@ MediaPortal 1.39. Based on the last public release 1.7.0.0.
 
 ## Status
 
-Latest package: `MayaHD-1.8.2.4-MP139.mpe1` (105,033,188 bytes); fixes the BasicHome overlay: the five menu rows keep keyboard focus on the middle row (controls 8501-8505 pin up/down/right to 8503), draw in `Segoe Light32` instead of `font32`, the left arrow opens the exit/sleep column again, a mouse click no longer selects the centred menu entry, and the plugin no longer blocks a timer thread on the GUI thread during shutdown (`SendThreadCallback` instead of `SendThreadCallbackAndWait`). `fonts.xml` is consolidated from 34 to 26 entries: eight legacy alias names were identical to an existing entry and are merged into it, so every defined font stays inside the 30-slot table of the MediaPortal font engine (it silently drops every font with an index above 29, which is why all `Segoe Light22/32/36/40` text was invisible). The package manifest uses the `Default` file group and the standard Welcome / Install / Setup Complete wizard flow.
+Latest package: `MayaHD-1.8.2.5-MP139.mpe1` (105,109,575 bytes); replaces the original MayaType fonts with bundled Selawik Light, Regular and Bold (SIL Open Font License 1.1, metric-compatible with Segoe UI). The extension installer registers the fonts automatically, so a fresh install no longer needs a manual font download. All `MayaType` family references in `fonts.xml` and the custom font presets are remapped to `Selawik Light` and `Selawik`. The Microsoft Segoe Media Center font files stay excluded because their EULA does not allow redistribution. `fonts.xml` keeps its 26 entries and the package manifest uses the `Default` file group and the standard Welcome / Install / Setup Complete wizard flow.
 
 | Item | Value |
 |---|---|
@@ -13,8 +13,18 @@ Latest package: `MayaHD-1.8.2.4-MP139.mpe1` (105,033,188 bytes); fixes the Basic
 | XML at audit | 479, 0 parse errors |
 | Images | 1,771, none over 1920 px |
 | Windows in run | Basic Home and classic Home load with functional menus, 0 type errors in log |
-| Package | `MayaHD-1.8.2.4-MP139.mpe1`, 105,033,188 bytes, 2,685 files, GUID `6c2951fd-0cb9-4d3d-b575-6992f429fe1c` |
-| SHA-256 | `d85d00a44a71dc29bd37ceb6f7b2045b3207a6c43dc8a0df9a142c7a46001cbf` |
+| Package | `MayaHD-1.8.2.5-MP139.mpe1`, 105,109,575 bytes, 2,689 files, GUID `6c2951fd-0cb9-4d3d-b575-6992f429fe1c` |
+| SHA-256 | `007a405f89fcdb6b04bec32da767b27ed470580e6b67b6c3bb2516b597ef9049` |
+
+## Changes in 1.8.2.5
+
+- Replaces the MayaType fonts with Selawik Light, Regular and Bold
+  (Microsoft, SIL Open Font License 1.1, metric-compatible with Segoe UI).
+- The package installs the three font files into the Windows font directory
+  through the extension installer (`CopyFont`) and includes the licence;
+  `fonts.xml` and both custom font presets now reference `Selawik Light` and
+  `Selawik`. No manual font installation is required.
+- The original Microsoft Segoe Media Center font files are not redistributed.
 
 ## Plugin layout ownership (1.8.0.4)
 
@@ -97,13 +107,27 @@ MayaHD is not in the MPE extension list, so there is no update via that list.
 
 ### Fonts
 
-The skin uses the three MayaType fonts (`mayatypelight.ttf`, `mayatypeui.ttf`
-and `mayatypeuitvg.ttf`). These files carry Microsoft Segoe Media Center
-copyright and EULA metadata; the licence allows use with the product they came
-with but does not permit redistribution. They are therefore not included in
-the MPEI package. Install the three fonts manually before starting
-MediaPortal; the original MayaHD project provides them on the MayaHD Fonts
-wiki page:
+The package ships three Selawik faces as a drop-in replacement for the
+original MayaType fonts:
+
+| Skin font family | Replacement | File |
+|---|---|---|
+| `MayaType Light` | `Selawik Light` | `selawik-light.ttf` |
+| `MayaType UI` | `Selawik` | `selawik-regular.ttf` |
+| `MayaType UI TVG` | `Selawik` | `selawik-regular.ttf` |
+
+Selawik is by Microsoft under the SIL Open Font License 1.1 and is
+metric-compatible with Segoe UI. The licence text ships as `tree/fonts/OFL.txt`
+and is installed as `%Skin%\MayaHD\OFL.txt`. The package installs the three
+font files into the Windows font directory through the extension installer
+(`CopyFont`), so no manual installation is needed; restart MediaPortal after
+installing the package.
+
+The original MayaType fonts (`mayatypelight.ttf`, `mayatypeui.ttf` and
+`mayatypeuitvg.ttf`) are Microsoft Segoe Media Center files. Their EULA
+allows use with the product they came with but does not permit redistribution
+inside a skin package, so they remain excluded. Users who prefer the exact
+original look can still install them manually from the MayaHD Fonts wiki page:
 <https://www.team-mediaportal.com/wiki/display/MediaPortal1/MayaHD+Fonts>
 
 ## Origin and rights
